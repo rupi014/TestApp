@@ -35,7 +35,7 @@ const SUBJECTS = [
   { key: 'sad',   name: 'Seguridad y Alta Disponibilidad',        abbr: 'SAD',     file: 'sad.json',                   icon: '🛡️', color: '#dc2626', group: 'asir', semester: 's2' },
   { key: 'ipeii', name: 'Itinerario Personal de Empleabilidad II', abbr: 'IPEII',  file: 'ipeii.json',                 icon: '🧭', color: '#d97706', group: 'asir', semester: 'otros' },
   { key: 'ssrs',  name: 'Seguridad en Sistemas, Redes y Servicios', abbr: 'SSRS',  file: 'seg-ssrs.json',              icon: '🔐', color: '#b91c1c', group: 'asir', semester: 'otros' },
-  { key: 'ing',   name: 'Inglés Profesional',                     abbr: 'ING',     file: 'ingles.json',                icon: '🏴󠁧󠁢󠁥󠁮󠁧󠁿', color: '#0d9488', group: 'asir', semester: 'otros' },
+  { key: 'ing',   name: 'Inglés Profesional',                     abbr: 'ING',     file: 'ingles.json',                icon: '🇬🇧', color: '#0d9488', group: 'asir', semester: 'otros' },
   { key: 'com',    name: 'Comun',                                  abbr: 'COM',     file: 'comun.json',                 icon: '🏥', color: '#14b8a6', group: 'osakidetza' },
   { key: 'cel',    name: 'Celador',                                abbr: 'CELA',    file: 'celador.json',               icon: '🧑‍⚕️', color: '#f59e0b', group: 'osakidetza' },
   { key: 'auxenf', name: 'Auxiliar de Enfermería',                 abbr: 'AUXENF',  file: 'auxiliar-enfermeria.json',   icon: '🩺', color: '#e11d48', group: 'osakidetza' },
