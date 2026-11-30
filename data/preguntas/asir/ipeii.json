@@ -1,0 +1,1446 @@
+{
+  "simulacro": "Autoevaluaciones UT1-UT6 - Itinerario Personal para la Empleabilidad II",
+  "total_preguntas": 120,
+  "preguntas": [
+    {
+      "numero": 1,
+      "unidad": "UT1",
+      "enunciado": "¿Qué tipo de currículum destaca más la evolución profesional cronológica desde el inicio?",
+      "opciones": {
+        "a": "Infográfico",
+        "b": "Mixto",
+        "c": "Funcional",
+        "d": "Cronológico"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 2,
+      "unidad": "UT1",
+      "enunciado": "¿Qué característica define a un currículum funcional?",
+      "opciones": {
+        "a": "Presenta gráficos interactivos",
+        "b": "Se centra en logros académicos",
+        "c": "Ordena la experiencia desde la más reciente",
+        "d": "Agrupa las competencias por bloques temáticos"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 3,
+      "unidad": "UT1",
+      "enunciado": "¿Cuál de los siguientes elementos NO es necesario incluir en una carta de presentación?",
+      "opciones": {
+        "a": "Extensión mínima de tres páginas",
+        "b": "Nombre del destinatario o empresa",
+        "c": "Datos personales",
+        "d": "Motivo de interés en el puesto"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 4,
+      "unidad": "UT1",
+      "enunciado": "¿Qué es el método STAR, aplicado a entrevistas por competencias?",
+      "opciones": {
+        "a": "Una técnica para redactar el CV",
+        "b": "Una guía para escribir cartas de motivación",
+        "c": "Un esquema para responder preguntas situacionales",
+        "d": "Un software de videoconferencias"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 5,
+      "unidad": "UT1",
+      "enunciado": "¿Qué canal es más apropiado para crear una red de contactos profesionales online?",
+      "opciones": {
+        "a": "TikTok",
+        "b": "WhatsApp",
+        "c": "Pinterest",
+        "d": "LinkedIn"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 6,
+      "unidad": "UT1",
+      "enunciado": "¿Cuál es el objetivo principal del videocurrículum?",
+      "opciones": {
+        "a": "Exponer trabajos prácticos",
+        "b": "Mostrar habilidades comunicativas y actitud",
+        "c": "Sustituir la carta de recomendación",
+        "d": "Registrar referencias laborales"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 7,
+      "unidad": "UT1",
+      "enunciado": "Una característica clave de la carta de presentación es:",
+      "opciones": {
+        "a": "Ser completamente genérica",
+        "b": "Ser más extensa que el CV",
+        "c": "Incluir todas las asignaturas cursadas",
+        "d": "Estar adaptada al puesto y la empresa"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 8,
+      "unidad": "UT1",
+      "enunciado": "¿Qué es un yacimiento de empleo?",
+      "opciones": {
+        "a": "Un área con gran demanda de empleo potencial",
+        "b": "Un puesto de trabajo público",
+        "c": "Una base de datos de exalumnos",
+        "d": "Un centro formativo de FP"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 9,
+      "unidad": "UT1",
+      "enunciado": "¿Cuál es una fuente de empleo del sector público?",
+      "opciones": {
+        "a": "Indeed",
+        "b": "LinkedIn",
+        "c": "Instagram",
+        "d": "SEPE"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 10,
+      "unidad": "UT1",
+      "enunciado": "En una dinámica grupal, el objetivo principal es:",
+      "opciones": {
+        "a": "Evaluar habilidades sociales y de trabajo en grupo",
+        "b": "Verificar conocimientos técnicos",
+        "c": "Realizar una entrevista individual",
+        "d": "Mostrar el expediente académico"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 11,
+      "unidad": "UT1",
+      "enunciado": "¿Qué técnica se usa en entrevistas para evaluar cómo actuó una persona en el pasado?",
+      "opciones": {
+        "a": "Entrevista por competencias",
+        "b": "Entrevista libre",
+        "c": "Evaluación por desempeño",
+        "d": "Role playing"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 12,
+      "unidad": "UT1",
+      "enunciado": "La reputación digital es:",
+      "opciones": {
+        "a": "La imagen profesional que se proyecta en entornos online",
+        "b": "El número de seguidores en redes",
+        "c": "Un tipo de carta formal",
+        "d": "Un currículum descargado"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 13,
+      "unidad": "UT1",
+      "enunciado": "¿Qué opción contribuye a mejorar la marca personal?",
+      "opciones": {
+        "a": "Criticar a otras personas públicamente",
+        "b": "No tener perfil en redes sociales",
+        "c": "Usar perfiles anónimos",
+        "d": "Compartir contenido profesional coherente"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 14,
+      "unidad": "UT1",
+      "enunciado": "¿Cuál es un ejemplo de herramienta para la búsqueda de empleo?",
+      "opciones": {
+        "a": "Calendario lunar",
+        "b": "Carta de recomendación",
+        "c": "Registro civil",
+        "d": "Portal de empleo"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 15,
+      "unidad": "UT1",
+      "enunciado": "¿Qué apartado del CV debe reflejar la formación académica?",
+      "opciones": {
+        "a": "Formación reglada",
+        "b": "Idiomas",
+        "c": "Perfil personal",
+        "d": "Experiencia laboral"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 16,
+      "unidad": "UT1",
+      "enunciado": "¿Qué indica que un CV ha sido personalizado para una oferta?",
+      "opciones": {
+        "a": "Tiene más de 3 páginas",
+        "b": "Incluye experiencias irrelevantes",
+        "c": "Tiene diseño colorido",
+        "d": "Se adapta al lenguaje y requisitos del puesto"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 17,
+      "unidad": "UT1",
+      "enunciado": "¿Qué no debe hacerse durante una entrevista laboral?",
+      "opciones": {
+        "a": "Mentir sobre la experiencia",
+        "b": "Preparar posibles respuestas",
+        "c": "Preguntar por las condiciones del puesto",
+        "d": "Investigar sobre la empresa"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 18,
+      "unidad": "UT1",
+      "enunciado": "¿Cuál de los siguientes documentos permite evidenciar habilidades y trabajos propios?",
+      "opciones": {
+        "a": "Padrón municipal",
+        "b": "Certificado médico",
+        "c": "Carta de queja",
+        "d": "Portfolio digital"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 19,
+      "unidad": "UT1",
+      "enunciado": "¿Qué estrategia favorece el networking?",
+      "opciones": {
+        "a": "Evitar el contacto con otros profesionales",
+        "b": "Esperar a ser contactado sin actuar",
+        "c": "Asistir a eventos profesionales y mantener contacto",
+        "d": "Usar solo redes personales"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 20,
+      "unidad": "UT1",
+      "enunciado": "¿Qué estructura básica debe tener una carta de presentación?",
+      "opciones": {
+        "a": "Introducción, cuerpo y cierre",
+        "b": "Una tabla comparativa",
+        "c": "Imágenes y emojis",
+        "d": "Solo nombre y apellidos"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 21,
+      "unidad": "UT2",
+      "enunciado": "¿Qué son las competencias personales?",
+      "opciones": {
+        "a": "Conocimientos técnicos adquiridos en un ciclo formativo",
+        "b": "Capacidades relacionadas con el autoconocimiento y la autorregulación",
+        "c": "Reglas externas que controlan el comportamiento",
+        "d": "Normas impuestas por el entorno social"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 22,
+      "unidad": "UT2",
+      "enunciado": "¿Qué implica tener empatía en un entorno profesional?",
+      "opciones": {
+        "a": "No mostrar emociones en el trabajo",
+        "b": "Comprender y respetar las emociones ajenas",
+        "c": "Controlar a los demás emocionalmente",
+        "d": "Aceptar cualquier comportamiento"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 23,
+      "unidad": "UT2",
+      "enunciado": "¿Qué caracteriza al liderazgo distribuido?",
+      "opciones": {
+        "a": "Las decisiones las toma el supervisor externo",
+        "b": "Una sola persona dirige todo el proceso",
+        "c": "Se evitan los conflictos decidiendo por mayoría",
+        "d": "El liderazgo es compartido entre los miembros del grupo"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 24,
+      "unidad": "UT2",
+      "enunciado": "¿Qué es una fase del trabajo grupal según el modelo de Tuckman?",
+      "opciones": {
+        "a": "Formación",
+        "b": "Gestión externa",
+        "c": "Asignación salarial",
+        "d": "Evaluación"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 25,
+      "unidad": "UT2",
+      "enunciado": "¿Cuál es un ejemplo de comunicación no verbal?",
+      "opciones": {
+        "a": "Gestos y posturas corporales",
+        "b": "Mensajes de correo electrónico",
+        "c": "Normas escritas del grupo",
+        "d": "Documentos administrativos"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 26,
+      "unidad": "UT2",
+      "enunciado": "¿Qué herramienta facilita la planificación visual del trabajo en grupo?",
+      "opciones": {
+        "a": "Mapa mental",
+        "b": "Registro de incidencias",
+        "c": "Contrato laboral",
+        "d": "Reglamento interno"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 27,
+      "unidad": "UT2",
+      "enunciado": "¿Qué actitud favorece el trabajo cooperativo?",
+      "opciones": {
+        "a": "Aislamiento funcional",
+        "b": "Competencia constante entre miembros",
+        "c": "Delegación en el líder",
+        "d": "Escucha activa y compromiso"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 28,
+      "unidad": "UT2",
+      "enunciado": "¿Qué significa autorregularse dentro de un equipo?",
+      "opciones": {
+        "a": "Revisar y adaptar el propio comportamiento",
+        "b": "Controlar las emociones ajenas",
+        "c": "Modificar la conducta de los demás",
+        "d": "Evitar tomar decisiones"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 29,
+      "unidad": "UT2",
+      "enunciado": "¿Cuál es una técnica para mejorar la comunicación en equipos?",
+      "opciones": {
+        "a": "Usar mensajes impersonales",
+        "b": "Evitar expresar opiniones personales",
+        "c": "Hablar siempre en primer lugar",
+        "d": "Turno de palabra y acuerdos sobre el canal de comunicación"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 30,
+      "unidad": "UT2",
+      "enunciado": "¿Qué elemento contribuye a una toma de decisiones compartida?",
+      "opciones": {
+        "a": "La imposición del criterio mayoritario",
+        "b": "El silencio como forma de acuerdo",
+        "c": "La votación secreta sin diálogo",
+        "d": "El consenso entre los miembros del grupo"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 31,
+      "unidad": "UT2",
+      "enunciado": "¿Cuál es un signo de compromiso con el grupo?",
+      "opciones": {
+        "a": "Delegar todas las responsabilidades",
+        "b": "Trabajar siempre de forma independiente",
+        "c": "Evitar los conflictos sin afrontarlos",
+        "d": "Cumplir tareas y ofrecer apoyo a compañeros"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 32,
+      "unidad": "UT2",
+      "enunciado": "¿Qué aspecto mejora la cohesión grupal?",
+      "opciones": {
+        "a": "La separación por niveles de experiencia",
+        "b": "El trabajo individualizado",
+        "c": "La participación activa de todos los miembros",
+        "d": "La organización jerárquica cerrada"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 33,
+      "unidad": "UT2",
+      "enunciado": "¿Qué permite la coevaluación en el trabajo en equipo?",
+      "opciones": {
+        "a": "Eliminar tareas poco productivas",
+        "b": "Imponer sanciones entre iguales",
+        "c": "Escoger líderes mediante votación",
+        "d": "Valorar de forma constructiva el desempeño del grupo"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 34,
+      "unidad": "UT2",
+      "enunciado": "¿Qué es una competencia social clave en el empleo?",
+      "opciones": {
+        "a": "Dominio del inglés",
+        "b": "Inteligencia técnica",
+        "c": "Asertividad",
+        "d": "Lectura de planos"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 35,
+      "unidad": "UT2",
+      "enunciado": "¿Qué ventaja tiene el feedback en el trabajo cooperativo?",
+      "opciones": {
+        "a": "Mejora la comunicación y el rendimiento",
+        "b": "Elimina la figura del coordinador",
+        "c": "Reduce la necesidad de planificación",
+        "d": "Sustituye la evaluación formal"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 36,
+      "unidad": "UT2",
+      "enunciado": "¿Qué canal es adecuado para una comunicación profesional digital?",
+      "opciones": {
+        "a": "Redes sociales personales",
+        "b": "Comunicación anónima",
+        "c": "Correo electrónico estructurado y claro",
+        "d": "Mensajes de voz informales"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 37,
+      "unidad": "UT2",
+      "enunciado": "¿Qué actitud favorece una adaptación comunicativa eficaz?",
+      "opciones": {
+        "a": "Evitar hacer preguntas",
+        "b": "Flexibilidad según el interlocutor y el contexto",
+        "c": "Hablar sin detenerse para aclarar",
+        "d": "Mantener siempre el mismo tono y registro"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 38,
+      "unidad": "UT2",
+      "enunciado": "¿Qué permite identificar un rol espontáneo en el grupo?",
+      "opciones": {
+        "a": "La descripción del puesto de trabajo",
+        "b": "La observación de las conductas reales",
+        "c": "El horario de entrada y salida",
+        "d": "El currículum de cada persona"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 39,
+      "unidad": "UT2",
+      "enunciado": "¿Qué valor refuerza la empleabilidad?",
+      "opciones": {
+        "a": "La experiencia exclusiva en un sector",
+        "b": "La dependencia del equipo directivo",
+        "c": "La responsabilidad individual y grupal",
+        "d": "El aislamiento profesional"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 40,
+      "unidad": "UT2",
+      "enunciado": "¿Qué permite una programación eficiente del trabajo?",
+      "opciones": {
+        "a": "Ejecutar tareas sin planificación",
+        "b": "Delegar todo en el líder",
+        "c": "Reducir la comunicación entre miembros",
+        "d": "Prever dificultades y asignar recursos adecuados"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 41,
+      "unidad": "UT3",
+      "enunciado": "La inteligencia emocional en el entorno laboral se define como:",
+      "opciones": {
+        "a": "La habilidad de evitar emociones en el trabajo",
+        "b": "La capacidad de reconocer, comprender y regular las emociones propias y ajenas",
+        "c": "El control absoluto de los impulsos emocionales",
+        "d": "La eliminación de emociones negativas"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 42,
+      "unidad": "UT3",
+      "enunciado": "El autoconocimiento emocional consiste en:",
+      "opciones": {
+        "a": "Cambiar las emociones por pensamientos positivos",
+        "b": "Identificar las propias emociones y cómo influyen en nuestras decisiones",
+        "c": "Suprimir las emociones en situaciones laborales",
+        "d": "Controlar las emociones sin reconocerlas"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 43,
+      "unidad": "UT3",
+      "enunciado": "Una estrategia eficaz de autorregulación emocional es:",
+      "opciones": {
+        "a": "Buscar siempre la aprobación de los demás",
+        "b": "Evitar expresar emociones en público",
+        "c": "Aplicar técnicas de respiración o pausa antes de reaccionar",
+        "d": "Ignorar las emociones para no distraerse"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 44,
+      "unidad": "UT3",
+      "enunciado": "Reconocer las emociones ajenas permite:",
+      "opciones": {
+        "a": "Evitar relacionarse con personas emocionales",
+        "b": "Ocultar nuestras propias emociones",
+        "c": "Tomar decisiones sin considerar a los demás",
+        "d": "Anticipar conflictos y fortalecer la empatía"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 45,
+      "unidad": "UT3",
+      "enunciado": "Validar las emociones de otra persona significa:",
+      "opciones": {
+        "a": "Aceptarlas sin juzgarlas ni negarlas",
+        "b": "Corregirlas para que sean más racionales",
+        "c": "Cambiarlas para mejorar el rendimiento",
+        "d": "Restarles importancia"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 46,
+      "unidad": "UT3",
+      "enunciado": "Una consecuencia positiva de la inteligencia emocional en el trabajo es:",
+      "opciones": {
+        "a": "Aumentar la competencia entre compañeros",
+        "b": "Fomentar la distancia profesional",
+        "c": "Reducir conflictos y mejorar la toma de decisiones",
+        "d": "Limitar la comunicación emocional"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 47,
+      "unidad": "UT3",
+      "enunciado": "Gestionar bien el tiempo implica:",
+      "opciones": {
+        "a": "Realizar todas las tareas sin descanso",
+        "b": "Priorizar la cantidad sobre la calidad",
+        "c": "Hacer lo importante de forma eficiente y equilibrada",
+        "d": "Trabajar sin planificación para ser flexible"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 48,
+      "unidad": "UT3",
+      "enunciado": "La planificación personal y profesional debe comenzar por:",
+      "opciones": {
+        "a": "Definir objetivos concretos y alcanzables",
+        "b": "Elaborar listas interminables de tareas",
+        "c": "Centrarse solo en tareas urgentes",
+        "d": "Dejar espacio a la improvisación total"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 49,
+      "unidad": "UT3",
+      "enunciado": "La matriz de Eisenhower ayuda a:",
+      "opciones": {
+        "a": "Eliminar todas las tareas no urgentes",
+        "b": "Sustituir la planificación por intuición",
+        "c": "Clasificar las tareas según su urgencia e importancia",
+        "d": "Delegar todas las tareas rutinarias"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 50,
+      "unidad": "UT3",
+      "enunciado": "Según el método Ivy Lee, una persona debe:",
+      "opciones": {
+        "a": "Cambiar de tarea cada cinco minutos",
+        "b": "Anotar todas las tareas posibles sin jerarquía",
+        "c": "Realizar solo las tareas más cortas primero",
+        "d": "Elaborar una lista de seis tareas diarias ordenadas por prioridad"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 51,
+      "unidad": "UT3",
+      "enunciado": "La actitud flexible ante el cambio se caracteriza por:",
+      "opciones": {
+        "a": "Responder activamente y con creatividad a nuevas situaciones",
+        "b": "Resistirse a las transformaciones del entorno",
+        "c": "Evitar toda forma de incertidumbre",
+        "d": "Mantener siempre las rutinas establecidas"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 52,
+      "unidad": "UT3",
+      "enunciado": "El estrés profesional es:",
+      "opciones": {
+        "a": "Un problema psicológico sin relación con el entorno laboral",
+        "b": "Una respuesta natural ante exigencias percibidas como amenazantes",
+        "c": "Una emoción exclusiva de personas poco organizadas",
+        "d": "Una actitud voluntaria frente a las dificultades"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 53,
+      "unidad": "UT3",
+      "enunciado": "Una técnica eficaz para reducir el estrés en el trabajo es:",
+      "opciones": {
+        "a": "Evitar toda interacción con el equipo",
+        "b": "Planificar el tiempo de forma realista y hacer pausas activas",
+        "c": "Ignorar los síntomas de cansancio",
+        "d": "Trabajar sin interrupciones durante horas"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 54,
+      "unidad": "UT3",
+      "enunciado": "La resiliencia profesional implica:",
+      "opciones": {
+        "a": "Ocultar las emociones ante los demás",
+        "b": "Mantener una actitud indiferente ante los errores",
+        "c": "Superar las dificultades y aprender de ellas",
+        "d": "Evitar enfrentarse a los problemas"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 55,
+      "unidad": "UT3",
+      "enunciado": "Una persona resiliente se caracteriza por:",
+      "opciones": {
+        "a": "Culpar a otros de sus fracasos",
+        "b": "Mantener una visión realista pero esperanzadora",
+        "c": "Negar sus emociones para no mostrar debilidad",
+        "d": "Rechazar la ayuda externa"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 56,
+      "unidad": "UT3",
+      "enunciado": "En el afrontamiento de conflictos laborales se recomienda:",
+      "opciones": {
+        "a": "Evitar el diálogo para no empeorar la situación",
+        "b": "Imponer las propias opiniones",
+        "c": "Escuchar activamente y buscar soluciones compartidas",
+        "d": "Rehuir toda confrontación"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 57,
+      "unidad": "UT3",
+      "enunciado": "El clima laboral se define como:",
+      "opciones": {
+        "a": "La productividad media de la empresa",
+        "b": "La política salarial vigente",
+        "c": "El número de empleados en plantilla",
+        "d": "La percepción compartida sobre el entorno de trabajo"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 58,
+      "unidad": "UT3",
+      "enunciado": "Las relaciones interpersonales positivas en el trabajo se basan en:",
+      "opciones": {
+        "a": "Respeto, comunicación clara y colaboración",
+        "b": "Silencio ante los desacuerdos",
+        "c": "Competencia y rivalidad entre compañeros",
+        "d": "Individualismo profesional"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 59,
+      "unidad": "UT3",
+      "enunciado": "La cohesión grupal se relaciona con:",
+      "opciones": {
+        "a": "La falta de normas compartidas",
+        "b": "El sentimiento de pertenencia y apoyo mutuo entre los miembros del equipo",
+        "c": "La jerarquía rígida dentro del grupo",
+        "d": "La ausencia de comunicación entre compañeros"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 60,
+      "unidad": "UT3",
+      "enunciado": "Un ambiente de trabajo saludable se caracteriza por:",
+      "opciones": {
+        "a": "Evitación de los conflictos y silenciamiento de opiniones",
+        "b": "Exigencias altas sin recursos suficientes",
+        "c": "Claridad de funciones, equidad y reconocimiento del esfuerzo",
+        "d": "Falta de autonomía y participación"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 61,
+      "unidad": "UT4",
+      "enunciado": "¿Qué es el emprendimiento con propósito?",
+      "opciones": {
+        "a": "Un negocio enfocado solo en maximizar beneficios",
+        "b": "Una iniciativa que busca generar impacto social y/o ambiental positivo",
+        "c": "Un modelo de inversión especulativa",
+        "d": "Una forma de vender productos sin estrategia"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 62,
+      "unidad": "UT4",
+      "enunciado": "¿Qué caracteriza al emprendimiento social?",
+      "opciones": {
+        "a": "Depende siempre de ayudas públicas",
+        "b": "Se basa únicamente en intereses comerciales",
+        "c": "Elimina la participación ciudadana",
+        "d": "Busca resolver un problema social desde la acción emprendedora"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 63,
+      "unidad": "UT4",
+      "enunciado": "¿Qué implica el intraemprendimiento?",
+      "opciones": {
+        "a": "Proponer mejoras desde dentro de una organización existente",
+        "b": "Ser autónomo sin depender de nadie",
+        "c": "Crear una empresa desde cero",
+        "d": "Rechazar toda forma de innovación"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 64,
+      "unidad": "UT4",
+      "enunciado": "¿Qué es una innovación de producto?",
+      "opciones": {
+        "a": "Una campaña publicitaria sin cambios reales",
+        "b": "La eliminación del departamento de ventas",
+        "c": "Un cambio en la forma jurídica de una empresa",
+        "d": "Una mejora en las características de un bien o servicio"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 65,
+      "unidad": "UT4",
+      "enunciado": "¿Qué tipo de innovación afecta a la gestión interna de una organización?",
+      "opciones": {
+        "a": "Innovación de marketing",
+        "b": "Innovación de producto",
+        "c": "Innovación organizativa",
+        "d": "Innovación económica"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 66,
+      "unidad": "UT4",
+      "enunciado": "¿Qué se entiende por cultura emprendedora?",
+      "opciones": {
+        "a": "Una actitud pasiva frente al cambio",
+        "b": "Un sistema obligatorio de creación de empresas",
+        "c": "El rechazo a los modelos colaborativos",
+        "d": "Conjunto de actitudes y valores que impulsan la iniciativa personal"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 67,
+      "unidad": "UT4",
+      "enunciado": "¿Qué valor es clave en el emprendimiento ético?",
+      "opciones": {
+        "a": "El oportunismo",
+        "b": "La imposición",
+        "c": "La responsabilidad",
+        "d": "El aislamiento"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 68,
+      "unidad": "UT4",
+      "enunciado": "¿Qué actitud fomenta la innovación?",
+      "opciones": {
+        "a": "Proactividad",
+        "b": "Repetición constante",
+        "c": "Conformismo",
+        "d": "Desinterés"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 69,
+      "unidad": "UT4",
+      "enunciado": "¿Qué elemento es esencial para el autoconocimiento?",
+      "opciones": {
+        "a": "Copiar ideas ajenas",
+        "b": "Evitar la reflexión personal",
+        "c": "Mantenerse ajeno a los cambios",
+        "d": "Identificar fortalezas y debilidades"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 70,
+      "unidad": "UT4",
+      "enunciado": "¿Qué es el empoderamiento personal?",
+      "opciones": {
+        "a": "Delegar siempre en otros",
+        "b": "Capacidad para tomar decisiones con autonomía y confianza",
+        "c": "Actuar sin asumir consecuencias",
+        "d": "Rechazar la crítica constructiva"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 71,
+      "unidad": "UT4",
+      "enunciado": "¿Qué es un ODS?",
+      "opciones": {
+        "a": "Orden de Desarrollo Simplificado",
+        "b": "Objetivo de Desarrollo Sostenible",
+        "c": "Oferta de Descuento Sostenible",
+        "d": "Organismo de Dirección Social"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 72,
+      "unidad": "UT4",
+      "enunciado": "¿Qué relación hay entre los ODS y el emprendimiento?",
+      "opciones": {
+        "a": "Son dos conceptos opuestos",
+        "b": "El emprendimiento puede contribuir al cumplimiento de los ODS",
+        "c": "Los ODS eliminan la innovación",
+        "d": "Solo aplican a grandes empresas"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 73,
+      "unidad": "UT4",
+      "enunciado": "¿Qué tipo de innovación busca soluciones simples y económicas?",
+      "opciones": {
+        "a": "Innovación especulativa",
+        "b": "Innovación frugal",
+        "c": "Innovación decorativa",
+        "d": "Innovación de lujo"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 74,
+      "unidad": "UT4",
+      "enunciado": "¿Qué es el Canvas de modelo de negocio?",
+      "opciones": {
+        "a": "Un diseño gráfico publicitario",
+        "b": "Un contrato de compraventa",
+        "c": "Herramienta visual para organizar una idea emprendedora",
+        "d": "Una forma de solicitar ayudas públicas"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 75,
+      "unidad": "UT4",
+      "enunciado": "¿Qué son las políticas públicas de emprendimiento?",
+      "opciones": {
+        "a": "Regulaciones que limitan la iniciativa",
+        "b": "Normas que prohíben innovar",
+        "c": "Programas y apoyos ofrecidos por instituciones para fomentar el emprendimiento",
+        "d": "Actividades privadas sin control"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 76,
+      "unidad": "UT4",
+      "enunciado": "¿Qué recurso puede ayudar a emprender?",
+      "opciones": {
+        "a": "Un vivero de empresas",
+        "b": "Un impuesto extra",
+        "c": "Una carta de despido",
+        "d": "Una sanción administrativa"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 77,
+      "unidad": "UT4",
+      "enunciado": "¿Qué objetivo busca la innovación sostenible?",
+      "opciones": {
+        "a": "Aumentar la exclusividad",
+        "b": "Vender sin límites",
+        "c": "Ignorar el impacto ambiental",
+        "d": "Crear valor respetando el entorno y las personas"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 78,
+      "unidad": "UT4",
+      "enunciado": "¿Qué permite el liderazgo ético?",
+      "opciones": {
+        "a": "Aislar a los equipos",
+        "b": "Evitar responsabilidades",
+        "c": "Tomar decisiones respetando valores y a las personas",
+        "d": "Imponer criterios personales"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 79,
+      "unidad": "UT4",
+      "enunciado": "¿Qué función tiene el autodiagnóstico emprendedor?",
+      "opciones": {
+        "a": "Identificar competencias propias para emprender",
+        "b": "Crear un logo publicitario",
+        "c": "Diseñar un videojuego",
+        "d": "Analizar el mercado bursátil"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 80,
+      "unidad": "UT4",
+      "enunciado": "¿Qué significa innovación aplicada?",
+      "opciones": {
+        "a": "Usar ideas copiadas",
+        "b": "Implementar mejoras reales en productos, servicios o procesos",
+        "c": "Publicar una página web estática",
+        "d": "Reducir gastos a toda costa"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 81,
+      "unidad": "UT5",
+      "enunciado": "¿Cuál es el primer paso para detectar oportunidades de emprendimiento?",
+      "opciones": {
+        "a": "Diseñar un plan financiero",
+        "b": "Analizar el entorno y los problemas reales",
+        "c": "Crear una idea original",
+        "d": "Definir la identidad visual"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 82,
+      "unidad": "UT5",
+      "enunciado": "¿Qué metodología parte del problema como motor de innovación?",
+      "opciones": {
+        "a": "Marketing mix",
+        "b": "Design Thinking",
+        "c": "Scrum",
+        "d": "Benchmarking"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 83,
+      "unidad": "UT5",
+      "enunciado": "¿Qué tipo de necesidad está relacionada con la autoestima y la pertenencia?",
+      "opciones": {
+        "a": "Latente",
+        "b": "Funcional",
+        "c": "Emocional",
+        "d": "Básica"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 84,
+      "unidad": "UT5",
+      "enunciado": "¿Qué técnica consiste en observar cómo una persona vive una experiencia paso a paso?",
+      "opciones": {
+        "a": "Análisis DAFO",
+        "b": "Árbol de problemas",
+        "c": "Mapa de empatía",
+        "d": "User Journey Map"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 85,
+      "unidad": "UT5",
+      "enunciado": "¿Qué se recomienda hacer antes de ofrecer soluciones a los usuarios?",
+      "opciones": {
+        "a": "Analizar los costes del proyecto",
+        "b": "Crear una campaña de marketing",
+        "c": "Realizar entrevistas de problema",
+        "d": "Probar prototipos"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 86,
+      "unidad": "UT5",
+      "enunciado": "¿Qué tipo de observación implica participar activamente en la experiencia del usuario?",
+      "opciones": {
+        "a": "Abierta",
+        "b": "Participante",
+        "c": "No participante",
+        "d": "Sistemática"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 87,
+      "unidad": "UT5",
+      "enunciado": "¿Cuál es la finalidad principal del análisis temático?",
+      "opciones": {
+        "a": "Elaborar el plan de comunicación",
+        "b": "Calcular los costes del proyecto",
+        "c": "Diseñar la solución final",
+        "d": "Identificar patrones y categorías en la información obtenida"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 88,
+      "unidad": "UT5",
+      "enunciado": "¿Qué cualidad del pensamiento creativo implica generar muchas ideas en poco tiempo?",
+      "opciones": {
+        "a": "Fluidez",
+        "b": "Flexibilidad",
+        "c": "Elaboración",
+        "d": "Originalidad"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 89,
+      "unidad": "UT5",
+      "enunciado": "¿Qué técnica creativa se basa en modificar, combinar o eliminar elementos de una idea?",
+      "opciones": {
+        "a": "Mind Mapping",
+        "b": "Brainstorming",
+        "c": "SCAMPER",
+        "d": "Analogías"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 90,
+      "unidad": "UT5",
+      "enunciado": "¿Cuál es la regla básica del brainstorming?",
+      "opciones": {
+        "a": "Priorizar la calidad sobre la cantidad",
+        "b": "Generar muchas ideas sin juzgar",
+        "c": "Criticar las ideas poco realistas",
+        "d": "Elaborar un resumen final"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 91,
+      "unidad": "UT5",
+      "enunciado": "¿Qué herramienta permite seleccionar ideas según su impacto y facilidad de aplicación?",
+      "opciones": {
+        "a": "FODA",
+        "b": "Matriz impacto-esfuerzo",
+        "c": "Matriz CAME",
+        "d": "Método MoSCoW"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 92,
+      "unidad": "UT5",
+      "enunciado": "¿Qué describe el modelo de negocio?",
+      "opciones": {
+        "a": "El diseño del logotipo y la marca",
+        "b": "El plan de marketing digital",
+        "c": "Solo los ingresos previstos",
+        "d": "Cómo la organización crea, entrega y captura valor"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 93,
+      "unidad": "UT5",
+      "enunciado": "¿Qué bloque del Business Model Canvas define el problema que se resuelve?",
+      "opciones": {
+        "a": "Recursos clave",
+        "b": "Estructura de costes",
+        "c": "Canales",
+        "d": "Propuesta de valor"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 94,
+      "unidad": "UT5",
+      "enunciado": "¿Qué herramienta evalúa los resultados éticos, sociales y medioambientales de una organización?",
+      "opciones": {
+        "a": "Plan de marketing",
+        "b": "Canvas financiero",
+        "c": "Balance social",
+        "d": "Lean Canvas"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 95,
+      "unidad": "UT5",
+      "enunciado": "¿Qué metodología promueve el ciclo “construir–medir–aprender”?",
+      "opciones": {
+        "a": "Design Thinking",
+        "b": "Canvas Ético",
+        "c": "Scrum",
+        "d": "Lean Startup"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 96,
+      "unidad": "UT5",
+      "enunciado": "¿Qué fase del Design Thinking busca comprender al usuario y su contexto?",
+      "opciones": {
+        "a": "Testear",
+        "b": "Idear",
+        "c": "Prototipar",
+        "d": "Empatizar"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 97,
+      "unidad": "UT5",
+      "enunciado": "¿Qué se entiende por “producto mínimo viable” (MVP)?",
+      "opciones": {
+        "a": "Un resumen del modelo de negocio",
+        "b": "Un producto completamente acabado",
+        "c": "Un prototipo funcional para validar una idea",
+        "d": "El producto más caro posible"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 98,
+      "unidad": "UT5",
+      "enunciado": "¿Qué indica una validación efectiva del problema-solución?",
+      "opciones": {
+        "a": "Dificultades para aplicar el prototipo",
+        "b": "Falta de interés por parte de los usuarios",
+        "c": "Interés real, aportes y disposición a probar la solución",
+        "d": "Respuestas ambiguas y evasivas"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 99,
+      "unidad": "UT5",
+      "enunciado": "¿Qué objetivo tiene el marketing inicial en un proyecto emprendedor?",
+      "opciones": {
+        "a": "Vender grandes volúmenes de producto",
+        "b": "Desarrollar campañas publicitarias complejas",
+        "c": "Contratar influencers",
+        "d": "Validar la propuesta y observar reacciones del público"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 100,
+      "unidad": "UT5",
+      "enunciado": "¿Qué principio debe guiar toda comunicación en el emprendimiento responsable?",
+      "opciones": {
+        "a": "Originalidad extrema",
+        "b": "Competitividad",
+        "c": "Impacto emocional",
+        "d": "Coherencia ética y respeto a las personas"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 101,
+      "unidad": "UT6",
+      "enunciado": "¿Cuál es un ejemplo de indicador de impacto ambiental?",
+      "opciones": {
+        "a": "Número de reuniones realizadas",
+        "b": "Nivel de satisfacción del equipo",
+        "c": "Kilogramos de residuos evitados",
+        "d": "Número de personas beneficiarias"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 102,
+      "unidad": "UT6",
+      "enunciado": "¿Cuál de los siguientes es un recurso material?",
+      "opciones": {
+        "a": "Mentor externo",
+        "b": "Servidor web",
+        "c": "Red social",
+        "d": "Aula o espacio físico"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 103,
+      "unidad": "UT6",
+      "enunciado": "¿Quiénes son los agentes implicados en un proyecto?",
+      "opciones": {
+        "a": "Todas las personas y entidades relacionadas con el proyecto",
+        "b": "Solo los financiadores",
+        "c": "Solo el equipo promotor",
+        "d": "Solo las personas beneficiarias"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 104,
+      "unidad": "UT6",
+      "enunciado": "¿Cuál es una recomendación para una presentación visual eficaz?",
+      "opciones": {
+        "a": "Leer todo el contenido",
+        "b": "Incluir mucho texto por diapositiva",
+        "c": "Utilizar efectos complejos",
+        "d": "Mantener coherencia visual"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 105,
+      "unidad": "UT6",
+      "enunciado": "¿Cuál es una fuente de financiación colectiva?",
+      "opciones": {
+        "a": "Fiare",
+        "b": "Benchmarking",
+        "c": "Software libre",
+        "d": "Verkami"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 106,
+      "unidad": "UT6",
+      "enunciado": "¿Qué debe garantizar un proyecto de impacto tecnológico?",
+      "opciones": {
+        "a": "Automatización completa",
+        "b": "Beneficio económico inmediato",
+        "c": "Exclusividad comercial",
+        "d": "Inclusividad digital"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 107,
+      "unidad": "UT6",
+      "enunciado": "¿Qué incluye un plan de acción?",
+      "opciones": {
+        "a": "Solo la visión",
+        "b": "Únicamente el presupuesto",
+        "c": "Actividades, responsables e indicadores",
+        "d": "Solo los objetivos"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 108,
+      "unidad": "UT6",
+      "enunciado": "¿Qué representa el punto de equilibrio o break-even?",
+      "opciones": {
+        "a": "El momento en que ingresos y costes se igualan",
+        "b": "La cantidad de clientes potenciales",
+        "c": "El presupuesto anual",
+        "d": "El gasto máximo permitido"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 109,
+      "unidad": "UT6",
+      "enunciado": "¿Qué describe la visión de un proyecto?",
+      "opciones": {
+        "a": "Los recursos disponibles",
+        "b": "El mercado objetivo",
+        "c": "La transformación futura deseada",
+        "d": "Los ingresos previstos"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 110,
+      "unidad": "UT6",
+      "enunciado": "¿Qué criterio de innovación responsable analiza si el proyecto genera nuevas desigualdades?",
+      "opciones": {
+        "a": "Inclusividad",
+        "b": "Participación activa",
+        "c": "Transparencia",
+        "d": "Relevancia del problema"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 111,
+      "unidad": "UT6",
+      "enunciado": "¿Qué significa la letra \"M\" de los objetivos SMART?",
+      "opciones": {
+        "a": "Motivadores",
+        "b": "Moderados",
+        "c": "Mensuales",
+        "d": "Medibles"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 112,
+      "unidad": "UT6",
+      "enunciado": "¿Qué herramienta permite analizar previamente los efectos esperados de un proyecto?",
+      "opciones": {
+        "a": "Elevator pitch",
+        "b": "Benchmarking",
+        "c": "Crowdfunding",
+        "d": "Evaluación de impacto ex ante"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 113,
+      "unidad": "UT6",
+      "enunciado": "¿Qué caracteriza principalmente a un proyecto ecosocial?",
+      "opciones": {
+        "a": "Se centra exclusivamente en la tecnología",
+        "b": "Resuelve problemas sociales o ambientales de forma sostenible",
+        "c": "Depende siempre de subvenciones públicas",
+        "d": "Busca únicamente beneficios económicos"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 114,
+      "unidad": "UT6",
+      "enunciado": "¿Cuál de las siguientes es una característica clave de un proyecto ecosocial?",
+      "opciones": {
+        "a": "Participación comunitaria",
+        "b": "Reducción de costes laborales",
+        "c": "Liderazgo autoritario",
+        "d": "Competencia agresiva"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 115,
+      "unidad": "UT6",
+      "enunciado": "¿Para qué sirve el estudio de la competencia?",
+      "opciones": {
+        "a": "Sustituir el estudio de mercado",
+        "b": "Detectar ventajas competitivas y oportunidades",
+        "c": "Copiar proyectos existentes",
+        "d": "Evitar hacer publicidad"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 116,
+      "unidad": "UT6",
+      "enunciado": "¿Cuál es el objetivo principal de un pitch?",
+      "opciones": {
+        "a": "Captar la atención de personas clave",
+        "b": "Evaluar la competencia",
+        "c": "Sustituir el plan de acción",
+        "d": "Presentar informes técnicos detallados"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 117,
+      "unidad": "UT6",
+      "enunciado": "¿Qué define la misión de un proyecto?",
+      "opciones": {
+        "a": "El presupuesto inicial",
+        "b": "La competencia existente",
+        "c": "Las tareas semanales",
+        "d": "Su propósito esencial"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 118,
+      "unidad": "UT6",
+      "enunciado": "¿Qué estudia principalmente el análisis de mercado?",
+      "opciones": {
+        "a": "Los recursos humanos",
+        "b": "El diseño gráfico",
+        "c": "El entorno y las personas usuarias potenciales",
+        "d": "La estructura organizativa"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 119,
+      "unidad": "UT6",
+      "enunciado": "¿Cuál es un ejemplo de objetivo SMART?",
+      "opciones": {
+        "a": "Conseguir mucho impacto",
+        "b": "Formar a 60 jóvenes en un año",
+        "c": "Mejorar el mundo",
+        "d": "Ser el mejor proyecto"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 120,
+      "unidad": "UT6",
+      "enunciado": "¿Cuál de los siguientes NO es un principio de la innovación responsable?",
+      "opciones": {
+        "a": "Anticipación",
+        "b": "Receptividad",
+        "c": "Inclusión",
+        "d": "Rentabilidad máxima"
+      },
+      "respuesta_correcta": "d"
+    }
+  ]
+}

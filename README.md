@@ -15,7 +15,7 @@
 Acceso a un catálogo organizado por categorías, con bancos de preguntas actualizados:
 
 #### 🖥️ ASIR
-Organizado por **Semestre 1** y **Semestre 2**:
+Organizado por **Semestre 1**, **Semestre 2** y **Otros Semestres**:
 
 **Semestre 1**
 - **IPEI**, **BBDD**, **SSOO**, **LM**, **IAW**, **SRI**, **PUERTOS**
@@ -26,6 +26,11 @@ Organizado por **Semestre 1** y **Semestre 2**:
 - **GBBDD**: Gestión de BBDD (119 preguntas, UT1-UT6)
 - **PAR**: Planificación y Admin. de Redes (139 preguntas, UT1-UT7)
 - **SAD**: Seguridad y Alta Disponibilidad (140 preguntas, UT1-UT7)
+
+**Otros Semestres**
+- **IPEII**: Itinerario Personal de Empleabilidad II (120 preguntas, UT1-UT6)
+- **SSRS**: Seguridad en Sistemas, Redes y Servicios (140 preguntas, UT1-UT7)
+- **ING**: Inglés Profesional (120 preguntas, UT1-UT6)
 
 #### 🏥 Osakidetza
 Oposiciones del Servicio Vasco de Salud:
