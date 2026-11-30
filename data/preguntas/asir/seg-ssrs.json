@@ -1,0 +1,1686 @@
+{
+  "simulacro": "Autoevaluaciones UT1-UT7 - Seguridad en Sistemas, Redes y Servicios",
+  "total_preguntas": 140,
+  "preguntas": [
+    {
+      "numero": 1,
+      "unidad": "UT1",
+      "enunciado": "¿Qué principio de Zero Trust establece que debemos asumir una brecha por defecto?",
+      "opciones": {
+        "a": "Asumir brecha por defecto",
+        "b": "Eliminar firewalls",
+        "c": "Acceso ilimitado",
+        "d": "No usar contraseñas"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 2,
+      "unidad": "UT1",
+      "enunciado": "¿Qué significa la 'C' de la tríada CID?",
+      "opciones": {
+        "a": "Control",
+        "b": "Comunicación",
+        "c": "Ciberataque",
+        "d": "Confidencialidad"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 3,
+      "unidad": "UT1",
+      "enunciado": "¿Qué control asegura la integridad de los datos?",
+      "opciones": {
+        "a": "Cifrado AES",
+        "b": "Hash criptográfico",
+        "c": "DLP",
+        "d": "VPN"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 4,
+      "unidad": "UT1",
+      "enunciado": "¿Cuál es un ejemplo de ataque pasivo?",
+      "opciones": {
+        "a": "Sniffing",
+        "b": "SQL Injection",
+        "c": "Ransomware",
+        "d": "Defacement"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 5,
+      "unidad": "UT1",
+      "enunciado": "¿Qué técnica de ingeniería social explota la urgencia o autoridad?",
+      "opciones": {
+        "a": "Microsegmentación",
+        "b": "Hardening",
+        "c": "Hashing",
+        "d": "Phishing"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 6,
+      "unidad": "UT1",
+      "enunciado": "¿Qué malware cifra archivos para pedir rescate?",
+      "opciones": {
+        "a": "Ransomware",
+        "b": "Troyano",
+        "c": "Spyware",
+        "d": "Adware"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 7,
+      "unidad": "UT1",
+      "enunciado": "¿Qué caso real evidenció la importancia de parches en SMBv1?",
+      "opciones": {
+        "a": "Stuxnet",
+        "b": "Sony Pictures",
+        "c": "WannaCry",
+        "d": "Colonial Pipeline"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 8,
+      "unidad": "UT1",
+      "enunciado": "¿Qué fase del análisis de riesgos identifica activos y amenazas?",
+      "opciones": {
+        "a": "Seguimiento",
+        "b": "Planificación",
+        "c": "Identificación",
+        "d": "Tratamiento"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 9,
+      "unidad": "UT1",
+      "enunciado": "¿Qué normativa establece principios de privacidad desde el diseño en la UE?",
+      "opciones": {
+        "a": "RGPD",
+        "b": "ISO 27001",
+        "c": "ENS",
+        "d": "NIST CSF"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 10,
+      "unidad": "UT1",
+      "enunciado": "¿Qué control correctivo asegura recuperación tras un incidente?",
+      "opciones": {
+        "a": "UEBA",
+        "b": "VPN",
+        "c": "MFA",
+        "d": "Backups verificados"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 11,
+      "unidad": "UT1",
+      "enunciado": "¿Qué técnica mitiga ataques de 'password spraying'?",
+      "opciones": {
+        "a": "Backup 3-2-1",
+        "b": "Deshabilitar macros",
+        "c": "MFA",
+        "d": "Segmentación de red"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 12,
+      "unidad": "UT1",
+      "enunciado": "¿Qué vector usan campañas de spear-phishing?",
+      "opciones": {
+        "a": "Correos electrónicos dirigidos",
+        "b": "Sniffing de red",
+        "c": "Ataques DDoS",
+        "d": "Segmentación OT"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 13,
+      "unidad": "UT1",
+      "enunciado": "¿Qué control protege disponibilidad?",
+      "opciones": {
+        "a": "Política de contraseñas",
+        "b": "Redundancia N+1",
+        "c": "Clasificación de datos",
+        "d": "Hash criptográfico"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 14,
+      "unidad": "UT1",
+      "enunciado": "¿Qué es un activo lógico?",
+      "opciones": {
+        "a": "Router",
+        "b": "Servidor físico",
+        "c": "CPD",
+        "d": "Base de datos"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 15,
+      "unidad": "UT1",
+      "enunciado": "¿Qué modelo de seguridad es 'shift-left'?",
+      "opciones": {
+        "a": "DevSecOps",
+        "b": "VPN",
+        "c": "IDS",
+        "d": "Firewall perimetral"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 16,
+      "unidad": "UT1",
+      "enunciado": "¿Qué herramienta detecta comportamientos anómalos en endpoints?",
+      "opciones": {
+        "a": "IAM",
+        "b": "Backup",
+        "c": "KMS",
+        "d": "EDR"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 17,
+      "unidad": "UT1",
+      "enunciado": "¿Qué estándar regula la seguridad en España en el sector público?",
+      "opciones": {
+        "a": "ENS",
+        "b": "ISO 27001",
+        "c": "NIST CSF",
+        "d": "RGPD"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 18,
+      "unidad": "UT1",
+      "enunciado": "¿Qué práctica protege la confidencialidad de contraseñas?",
+      "opciones": {
+        "a": "Hash criptográfico",
+        "b": "Gestores de contraseñas",
+        "c": "Backup",
+        "d": "VPN"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 19,
+      "unidad": "UT1",
+      "enunciado": "¿Qué control limita privilegios en cloud?",
+      "opciones": {
+        "a": "SIEM",
+        "b": "EDR",
+        "c": "UEBA",
+        "d": "IAM/PAM"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 20,
+      "unidad": "UT1",
+      "enunciado": "¿Qué control se usa para detectar MFA fatigue?",
+      "opciones": {
+        "a": "Cifrado TLS",
+        "b": "Redundancia N+1",
+        "c": "Política IAM",
+        "d": "Reglas SIEM"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 21,
+      "unidad": "UT2",
+      "enunciado": "¿Qué es la seguridad física en entornos TIC?",
+      "opciones": {
+        "a": "Gestión de usuarios en Linux",
+        "b": "Medidas para proteger hardware e instalaciones",
+        "c": "Implementación de TLS",
+        "d": "Configuración de contraseñas seguras"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 22,
+      "unidad": "UT2",
+      "enunciado": "¿Qué elemento pertenece a la seguridad física?",
+      "opciones": {
+        "a": "Configuración de firewalls",
+        "b": "Control de accesos biométricos",
+        "c": "Gestión de logs",
+        "d": "Cifrado LUKS"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 23,
+      "unidad": "UT2",
+      "enunciado": "¿Qué sistema permite vigilar instalaciones TIC en tiempo real?",
+      "opciones": {
+        "a": "CCTV",
+        "b": "AppArmor",
+        "c": "WSUS",
+        "d": "PAM"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 24,
+      "unidad": "UT2",
+      "enunciado": "¿Qué dispositivo garantiza energía durante un corte eléctrico?",
+      "opciones": {
+        "a": "Router inalámbrico",
+        "b": "Switch de red",
+        "c": "SAI (UPS)",
+        "d": "Balanceador de carga"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 25,
+      "unidad": "UT2",
+      "enunciado": "¿Qué parámetros ambientales son críticos en un CPD?",
+      "opciones": {
+        "a": "Memoria RAM y CPU",
+        "b": "Cantidad de discos duros",
+        "c": "Número de usuarios conectados",
+        "d": "Temperatura y humedad"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 26,
+      "unidad": "UT2",
+      "enunciado": "¿Qué sistema de extinción protege mejor equipos TIC?",
+      "opciones": {
+        "a": "Agua a presión",
+        "b": "Extintores de espuma",
+        "c": "Gases inertizados (FM-200, Novec 1230)",
+        "d": "Arena química"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 27,
+      "unidad": "UT2",
+      "enunciado": "¿Qué es el hardening?",
+      "opciones": {
+        "a": "Una política de VLAN",
+        "b": "Un tipo de RAID",
+        "c": "Una técnica de backup",
+        "d": "Configuración segura para reducir vulnerabilidades"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 28,
+      "unidad": "UT2",
+      "enunciado": "¿Qué organización publica benchmarks de seguridad?",
+      "opciones": {
+        "a": "NIST",
+        "b": "ISO",
+        "c": "IEEE",
+        "d": "CIS (Center for Internet Security)"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 29,
+      "unidad": "UT2",
+      "enunciado": "¿Qué servicio se deshabilita normalmente por inseguro?",
+      "opciones": {
+        "a": "RDP",
+        "b": "SSH",
+        "c": "HTTPS",
+        "d": "Telnet"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 30,
+      "unidad": "UT2",
+      "enunciado": "¿Qué establece el principio de mínimos privilegios?",
+      "opciones": {
+        "a": "Permitir todo por defecto",
+        "b": "Asignar siempre privilegios de root",
+        "c": "Evitar contraseñas",
+        "d": "Conceder solo permisos necesarios"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 31,
+      "unidad": "UT2",
+      "enunciado": "¿Qué marco gestiona autenticación en Linux?",
+      "opciones": {
+        "a": "PAM",
+        "b": "Ansible",
+        "c": "IIS",
+        "d": "WSUS"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 32,
+      "unidad": "UT2",
+      "enunciado": "¿Qué significa MFA?",
+      "opciones": {
+        "a": "Auditoría manual",
+        "b": "Almacenamiento redundante",
+        "c": "Autenticación multifactor",
+        "d": "Firewall de aplicaciones"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 33,
+      "unidad": "UT2",
+      "enunciado": "¿Qué herramienta cifra discos en Windows?",
+      "opciones": {
+        "a": "BitLocker",
+        "b": "OpenSSL",
+        "c": "TPM",
+        "d": "LUKS"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 34,
+      "unidad": "UT2",
+      "enunciado": "¿Qué estándar usa LUKS habitualmente?",
+      "opciones": {
+        "a": "SHA1",
+        "b": "RSA",
+        "c": "MD5",
+        "d": "AES"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 35,
+      "unidad": "UT2",
+      "enunciado": "¿Qué protocolo cifra comunicaciones en red?",
+      "opciones": {
+        "a": "TLS",
+        "b": "FTP",
+        "c": "SNMP",
+        "d": "SMTP"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 36,
+      "unidad": "UT2",
+      "enunciado": "¿Qué chip asegura claves y arranque íntegro?",
+      "opciones": {
+        "a": "TPM",
+        "b": "GPU",
+        "c": "SSD",
+        "d": "CPU"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 37,
+      "unidad": "UT2",
+      "enunciado": "¿Qué servicio gestiona actualizaciones en Windows?",
+      "opciones": {
+        "a": "Hyper-V",
+        "b": "IIS",
+        "c": "Active Directory",
+        "d": "WSUS"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 38,
+      "unidad": "UT2",
+      "enunciado": "¿Qué herramienta de automatización despliega parches?",
+      "opciones": {
+        "a": "DHCP",
+        "b": "Apache",
+        "c": "Samba",
+        "d": "Ansible"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 39,
+      "unidad": "UT2",
+      "enunciado": "¿Qué herramienta recolecta y analiza logs?",
+      "opciones": {
+        "a": "RAID",
+        "b": "BitLocker",
+        "c": "Wazuh",
+        "d": "LUKS"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 40,
+      "unidad": "UT2",
+      "enunciado": "¿Qué solución detecta incidentes en endpoints?",
+      "opciones": {
+        "a": "Switch",
+        "b": "VLAN",
+        "c": "Proxy",
+        "d": "EDR"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 41,
+      "unidad": "UT3",
+      "enunciado": "¿Qué protocolo añade firmas digitales para validar respuestas DNS?",
+      "opciones": {
+        "a": "SMTP",
+        "b": "DHCP",
+        "c": "ICMP",
+        "d": "DNSSEC"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 42,
+      "unidad": "UT3",
+      "enunciado": "¿Qué protocolo cifra consultas DNS utilizando TLS en el puerto 853?",
+      "opciones": {
+        "a": "DoT",
+        "b": "ICMP",
+        "c": "HTTP",
+        "d": "FTP"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 43,
+      "unidad": "UT3",
+      "enunciado": "¿Qué técnica separa las consultas DNS internas y externas?",
+      "opciones": {
+        "a": "Split-DNS",
+        "b": "NAT",
+        "c": "Subnetting",
+        "d": "Proxy ARP"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 44,
+      "unidad": "UT3",
+      "enunciado": "¿Qué ataque explota respuestas DNS para saturar a una víctima?",
+      "opciones": {
+        "a": "Ping sweep",
+        "b": "ARP spoofing",
+        "c": "Amplificación DNS",
+        "d": "SQL injection"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 45,
+      "unidad": "UT3",
+      "enunciado": "¿Qué cabecera HTTP fuerza a los navegadores a usar siempre HTTPS?",
+      "opciones": {
+        "a": "HSTS",
+        "b": "X-Frame-Options",
+        "c": "CSP",
+        "d": "X-Powered-By"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 46,
+      "unidad": "UT3",
+      "enunciado": "¿Qué componente inspecciona tráfico HTTP en tiempo real y bloquea ataques web?",
+      "opciones": {
+        "a": "NAT",
+        "b": "Proxy inverso",
+        "c": "WAF (ModSecurity)",
+        "d": "IDS"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 47,
+      "unidad": "UT3",
+      "enunciado": "¿Qué mecanismo de correo define los servidores autorizados para enviar en nombre de un dominio?",
+      "opciones": {
+        "a": "OCSP",
+        "b": "DNSSEC",
+        "c": "IMAP",
+        "d": "SPF"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 48,
+      "unidad": "UT3",
+      "enunciado": "¿Qué sistema añade una firma digital a los correos electrónicos?",
+      "opciones": {
+        "a": "SPF",
+        "b": "DKIM",
+        "c": "FTP",
+        "d": "TLS"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 49,
+      "unidad": "UT3",
+      "enunciado": "¿Qué política complementa SPF y DKIM estableciendo reglas para correos no autorizados?",
+      "opciones": {
+        "a": "NAT",
+        "b": "GRE",
+        "c": "SSL",
+        "d": "DMARC"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 50,
+      "unidad": "UT3",
+      "enunciado": "¿Qué protocolo reemplaza FTP plano transmitiendo datos cifrados sobre SSH?",
+      "opciones": {
+        "a": "SFTP",
+        "b": "POP3",
+        "c": "HTTP",
+        "d": "TFTP"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 51,
+      "unidad": "UT3",
+      "enunciado": "¿Qué protocolo cifra la señalización en VoIP para proteger mensajes SIP?",
+      "opciones": {
+        "a": "ICMP",
+        "b": "SRTP",
+        "c": "BGP",
+        "d": "TLS"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 52,
+      "unidad": "UT3",
+      "enunciado": "¿Qué protocolo cifra el flujo de audio en llamadas VoIP?",
+      "opciones": {
+        "a": "SRTP",
+        "b": "RTP",
+        "c": "FTP",
+        "d": "TCP"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 53,
+      "unidad": "UT3",
+      "enunciado": "¿Qué amenaza en VoIP consiste en realizar llamadas internacionales fraudulentas?",
+      "opciones": {
+        "a": "Toll fraud",
+        "b": "Phishing",
+        "c": "ARP spoofing",
+        "d": "Ping of death"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 54,
+      "unidad": "UT3",
+      "enunciado": "¿Qué protocolo automatiza la emisión y renovación de certificados TLS gratuitos?",
+      "opciones": {
+        "a": "ACME/Let’s Encrypt",
+        "b": "SMTP",
+        "c": "SSLv2",
+        "d": "SCP"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 55,
+      "unidad": "UT3",
+      "enunciado": "¿Qué técnica incluye el estado de un certificado durante el handshake TLS?",
+      "opciones": {
+        "a": "CSP",
+        "b": "NAT",
+        "c": "SPF",
+        "d": "OCSP stapling"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 56,
+      "unidad": "UT3",
+      "enunciado": "¿Qué política obliga a los navegadores a usar siempre HTTPS?",
+      "opciones": {
+        "a": "DNSSEC",
+        "b": "ICMP",
+        "c": "HSTS",
+        "d": "SSLv2"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 57,
+      "unidad": "UT3",
+      "enunciado": "¿Qué métrica mide la calidad de un servicio, como latencia o disponibilidad?",
+      "opciones": {
+        "a": "KPI",
+        "b": "SLI",
+        "c": "API",
+        "d": "SLA"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 58,
+      "unidad": "UT3",
+      "enunciado": "¿Qué herramienta correlaciona eventos de seguridad y permite orquestar respuestas?",
+      "opciones": {
+        "a": "SIEM/SOAR",
+        "b": "FTP",
+        "c": "IDS",
+        "d": "DNSSEC"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 59,
+      "unidad": "UT3",
+      "enunciado": "¿Qué concepto en cloud define permisos y accesos basados en mínimos privilegios?",
+      "opciones": {
+        "a": "MPLS",
+        "b": "SLA",
+        "c": "IAM",
+        "d": "VPN"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 60,
+      "unidad": "UT3",
+      "enunciado": "¿Qué sistema mantiene inventarios y topologías lógicas de red?",
+      "opciones": {
+        "a": "SMTP",
+        "b": "FTP",
+        "c": "DNS",
+        "d": "CMDB"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 61,
+      "unidad": "UT4",
+      "enunciado": "¿Qué organización publica el listado OWASP Top 10?",
+      "opciones": {
+        "a": "NIST",
+        "b": "OWASP",
+        "c": "ISO",
+        "d": "IEC"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 62,
+      "unidad": "UT4",
+      "enunciado": "¿Qué tipo de vulnerabilidad permite inyectar código en las entradas de usuario?",
+      "opciones": {
+        "a": "XSS",
+        "b": "SSRF",
+        "c": "Inyección",
+        "d": "CSRF"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 63,
+      "unidad": "UT4",
+      "enunciado": "¿Qué vulnerabilidad permite ejecutar scripts en el navegador de otro usuario?",
+      "opciones": {
+        "a": "XXE",
+        "b": "SQLi",
+        "c": "CSRF",
+        "d": "XSS"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 64,
+      "unidad": "UT4",
+      "enunciado": "¿Qué ataque explota documentos XML para acceder a archivos internos?",
+      "opciones": {
+        "a": "SSRF",
+        "b": "CSRF",
+        "c": "XSS",
+        "d": "XXE"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 65,
+      "unidad": "UT4",
+      "enunciado": "¿Qué vulnerabilidad aprovecha datos serializados maliciosos?",
+      "opciones": {
+        "a": "CSRF",
+        "b": "Deserialización insegura",
+        "c": "XSS",
+        "d": "Inyección SQL"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 66,
+      "unidad": "UT4",
+      "enunciado": "¿Qué ataque induce a un usuario autenticado a realizar acciones no deseadas?",
+      "opciones": {
+        "a": "CSRF",
+        "b": "XXE",
+        "c": "SSRF",
+        "d": "XSS"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 67,
+      "unidad": "UT4",
+      "enunciado": "¿Qué vulnerabilidad permite a un servidor acceder a recursos internos o externos?",
+      "opciones": {
+        "a": "XSS",
+        "b": "SQLi",
+        "c": "SSRF",
+        "d": "CSRF"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 68,
+      "unidad": "UT4",
+      "enunciado": "¿Qué tipo de error muestra información sensible al usuario?",
+      "opciones": {
+        "a": "Error verboso",
+        "b": "Error genérico",
+        "c": "Error crítico",
+        "d": "Error local"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 69,
+      "unidad": "UT4",
+      "enunciado": "¿Qué herramienta se usa para análisis dinámico de aplicaciones web?",
+      "opciones": {
+        "a": "OWASP ZAP",
+        "b": "SonarQube",
+        "c": "Metasploit",
+        "d": "Dependency-Check"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 70,
+      "unidad": "UT4",
+      "enunciado": "¿Qué herramienta se usa para análisis estático del código fuente?",
+      "opciones": {
+        "a": "SonarQube",
+        "b": "Burp Suite",
+        "c": "Dradis",
+        "d": "OWASP ZAP"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 71,
+      "unidad": "UT4",
+      "enunciado": "¿Qué herramienta permite analizar vulnerabilidades en dependencias externas?",
+      "opciones": {
+        "a": "Splunk",
+        "b": "OWASP Dependency-Check",
+        "c": "ELK Stack",
+        "d": "Metasploit"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 72,
+      "unidad": "UT4",
+      "enunciado": "¿Qué fase del pentesting implica recopilar información del objetivo?",
+      "opciones": {
+        "a": "Explotación",
+        "b": "Reconocimiento",
+        "c": "Post-explotación",
+        "d": "Verificación"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 73,
+      "unidad": "UT4",
+      "enunciado": "¿Qué cabecera obliga al navegador a usar HTTPS?",
+      "opciones": {
+        "a": "X-Content-Type-Options",
+        "b": "HSTS",
+        "c": "X-Frame-Options",
+        "d": "CSP"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 74,
+      "unidad": "UT4",
+      "enunciado": "¿Qué cabecera define qué fuentes de contenido son permitidas?",
+      "opciones": {
+        "a": "X-Frame-Options",
+        "b": "CSP",
+        "c": "nosniff",
+        "d": "HSTS"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 75,
+      "unidad": "UT4",
+      "enunciado": "¿Qué cabecera evita ataques de clickjacking?",
+      "opciones": {
+        "a": "X-Frame-Options",
+        "b": "nosniff",
+        "c": "CSP",
+        "d": "HSTS"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 76,
+      "unidad": "UT4",
+      "enunciado": "¿Qué atributo de cookie impide acceso mediante JavaScript?",
+      "opciones": {
+        "a": "Secure",
+        "b": "Domain",
+        "c": "SameSite",
+        "d": "HttpOnly"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 77,
+      "unidad": "UT4",
+      "enunciado": "¿Qué técnica de autenticación requiere más de un factor de verificación?",
+      "opciones": {
+        "a": "CAPTCHA",
+        "b": "MFA",
+        "c": "RBAC",
+        "d": "ABAC"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 78,
+      "unidad": "UT4",
+      "enunciado": "¿Qué documento lista todas las dependencias de una aplicación?",
+      "opciones": {
+        "a": "GDPR",
+        "b": "SLA",
+        "c": "SBOM",
+        "d": "CVSS"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 79,
+      "unidad": "UT4",
+      "enunciado": "¿Qué herramienta se usa para centralizar y visualizar logs?",
+      "opciones": {
+        "a": "ELK Stack",
+        "b": "Nmap",
+        "c": "Dradis",
+        "d": "OWASP ZAP"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 80,
+      "unidad": "UT4",
+      "enunciado": "¿Qué informe documenta hallazgos, riesgo y remediaciones?",
+      "opciones": {
+        "a": "Informe financiero",
+        "b": "Informe técnico",
+        "c": "Informe ejecutivo",
+        "d": "Informe de usuario"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 81,
+      "unidad": "UT5",
+      "enunciado": "¿Qué técnica permite dividir una red física en varios dominios lógicos independientes?",
+      "opciones": {
+        "a": "DHCP snooping",
+        "b": "MITM",
+        "c": "VLAN",
+        "d": "ARP spoofing"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 82,
+      "unidad": "UT5",
+      "enunciado": "¿Qué protocolo de seguridad inalámbrica utiliza SAE para una autenticación más robusta?",
+      "opciones": {
+        "a": "WEP",
+        "b": "TKIP",
+        "c": "WPA2",
+        "d": "WPA3"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 83,
+      "unidad": "UT5",
+      "enunciado": "¿Qué ataque se basa en interceptar y modificar el tráfico entre dos dispositivos?",
+      "opciones": {
+        "a": "DNS Spoofing",
+        "b": "MITM",
+        "c": "Ping Flood",
+        "d": "Port Scanning"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 84,
+      "unidad": "UT5",
+      "enunciado": "¿Qué herramienta se utiliza para detectar y prevenir intrusiones en la red?",
+      "opciones": {
+        "a": "Ping",
+        "b": "Wireshark",
+        "c": "Snort",
+        "d": "tcpdump"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 85,
+      "unidad": "UT5",
+      "enunciado": "¿Qué protocolo se utiliza para exportar información de flujos de red y detectar anomalías?",
+      "opciones": {
+        "a": "SMTP",
+        "b": "NetFlow",
+        "c": "ICMP",
+        "d": "ARP"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 86,
+      "unidad": "UT5",
+      "enunciado": "¿Cuál de las siguientes opciones describe mejor el propósito de una VPN?",
+      "opciones": {
+        "a": "Crear un túnel cifrado para comunicación segura",
+        "b": "Aumentar la velocidad de la red",
+        "c": "Bloquear todo el tráfico saliente",
+        "d": "Permitir accesos públicos"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 87,
+      "unidad": "UT5",
+      "enunciado": "¿Qué protocolo de comunicación segura se recomienda actualmente para HTTPS?",
+      "opciones": {
+        "a": "TLS 1.3",
+        "b": "SSL 2.0",
+        "c": "TLS 1.0",
+        "d": "SSH 1.0"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 88,
+      "unidad": "UT5",
+      "enunciado": "¿Qué política obliga al navegador a usar siempre HTTPS?",
+      "opciones": {
+        "a": "NAT",
+        "b": "CSP",
+        "c": "DLP",
+        "d": "HSTS"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 89,
+      "unidad": "UT5",
+      "enunciado": "¿Qué técnica limita el número de solicitudes o conexiones por unidad de tiempo?",
+      "opciones": {
+        "a": "NAT dinámico",
+        "b": "VLAN hopping",
+        "c": "Flooding",
+        "d": "Rate limiting"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 90,
+      "unidad": "UT5",
+      "enunciado": "¿Qué dispositivo descarta tráfico hacia una dirección bajo ataque DDoS?",
+      "opciones": {
+        "a": "Proxy",
+        "b": "Firewall",
+        "c": "Blackhole",
+        "d": "Switch"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 91,
+      "unidad": "UT5",
+      "enunciado": "¿Qué tecnología distribuye contenido para mitigar ataques y mejorar la disponibilidad?",
+      "opciones": {
+        "a": "DNS",
+        "b": "CDN",
+        "c": "DHCP",
+        "d": "IDS"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 92,
+      "unidad": "UT5",
+      "enunciado": "¿Qué extensión de BGP permite distribuir reglas de filtrado contra ataques DDoS?",
+      "opciones": {
+        "a": "VRF",
+        "b": "IPSec",
+        "c": "Flowspec",
+        "d": "STP"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 93,
+      "unidad": "UT5",
+      "enunciado": "¿Qué protocolo móvil puede ser atacado mediante IMSI Catchers?",
+      "opciones": {
+        "a": "WiFi",
+        "b": "NFC",
+        "c": "Ethernet",
+        "d": "4G"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 94,
+      "unidad": "UT5",
+      "enunciado": "¿Qué tecnología de corto alcance se usa en pagos móviles y puede sufrir relay attacks?",
+      "opciones": {
+        "a": "NFC",
+        "b": "LTE",
+        "c": "Bluetooth",
+        "d": "ZigBee"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 95,
+      "unidad": "UT5",
+      "enunciado": "¿Qué arquitectura separa el plano de control y el de datos en las redes?",
+      "opciones": {
+        "a": "WLAN",
+        "b": "SDN",
+        "c": "VPN",
+        "d": "LAN"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 96,
+      "unidad": "UT5",
+      "enunciado": "¿Qué modelo elimina la confianza implícita en la red y valida cada acceso?",
+      "opciones": {
+        "a": "Client-Server",
+        "b": "Peer to Peer",
+        "c": "Zero Trust Network",
+        "d": "Mesh Network"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 97,
+      "unidad": "UT5",
+      "enunciado": "¿Qué protocolo permite comunicación cifrada y administración remota segura?",
+      "opciones": {
+        "a": "FTP",
+        "b": "HTTP",
+        "c": "SSH",
+        "d": "Telnet"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 98,
+      "unidad": "UT5",
+      "enunciado": "¿Qué herramienta moderna de VPN destaca por su eficiencia y simplicidad?",
+      "opciones": {
+        "a": "IPSec",
+        "b": "WireGuard",
+        "c": "GRE",
+        "d": "OpenVPN"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 99,
+      "unidad": "UT5",
+      "enunciado": "¿Qué mecanismo valida la correspondencia IP-MAC para evitar ataques ARP falsos?",
+      "opciones": {
+        "a": "DNSSEC",
+        "b": "NAT estático",
+        "c": "Dynamic ARP Inspection",
+        "d": "Port mirroring"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 100,
+      "unidad": "UT5",
+      "enunciado": "¿Qué tecnología permite controlar el acceso a la red verificando identidad y cumplimiento?",
+      "opciones": {
+        "a": "NAC",
+        "b": "FTP",
+        "c": "DHCP",
+        "d": "SMTP"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 101,
+      "unidad": "UT6",
+      "enunciado": "¿Qué técnica garantiza el aislamiento de aplicaciones en sistemas operativos móviles?",
+      "opciones": {
+        "a": "Debugging",
+        "b": "Multiproceso",
+        "c": "Rooting",
+        "d": "Sandboxing"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 102,
+      "unidad": "UT6",
+      "enunciado": "En iOS, el almacenamiento seguro de credenciales se gestiona mediante:",
+      "opciones": {
+        "a": "Registry",
+        "b": "SafeStore",
+        "c": "Keychain",
+        "d": "Vault"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 103,
+      "unidad": "UT6",
+      "enunciado": "¿Qué componente proporciona almacenamiento de claves protegido por hardware en Android?",
+      "opciones": {
+        "a": "BIOS",
+        "b": "Keystore",
+        "c": "TPM",
+        "d": "TrustStore"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 104,
+      "unidad": "UT6",
+      "enunciado": "¿Qué protocolo IoT usa el modelo publicación/suscripción?",
+      "opciones": {
+        "a": "SNMP",
+        "b": "HTTP",
+        "c": "POP3",
+        "d": "MQTT"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 105,
+      "unidad": "UT6",
+      "enunciado": "¿Qué protocolo IoT está basado en UDP y permite operaciones RESTful?",
+      "opciones": {
+        "a": "CoAP",
+        "b": "MQTT",
+        "c": "Zigbee",
+        "d": "BLE"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 106,
+      "unidad": "UT6",
+      "enunciado": "¿Qué estándar inalámbrico IoT se basa en IEEE 802.15.4?",
+      "opciones": {
+        "a": "NFC",
+        "b": "Zigbee",
+        "c": "Bluetooth",
+        "d": "Wi-Fi"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 107,
+      "unidad": "UT6",
+      "enunciado": "¿Qué variante de Bluetooth está optimizada para bajo consumo energético?",
+      "opciones": {
+        "a": "BLE",
+        "b": "Enhanced Rate",
+        "c": "SuperBlue",
+        "d": "Classic"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 108,
+      "unidad": "UT6",
+      "enunciado": "¿Qué elemento central en MQTT gestiona la comunicación entre publicadores y suscriptores?",
+      "opciones": {
+        "a": "Proxy",
+        "b": "Gateway",
+        "c": "Router",
+        "d": "Broker"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 109,
+      "unidad": "UT6",
+      "enunciado": "¿Cuál es una amenaza común en dispositivos IoT?",
+      "opciones": {
+        "a": "Uso de credenciales por defecto",
+        "b": "Alta redundancia",
+        "c": "Batería de larga duración",
+        "d": "Actualización automática"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 110,
+      "unidad": "UT6",
+      "enunciado": "¿Qué mecanismo garantiza que un dispositivo solo ejecute firmware firmado?",
+      "opciones": {
+        "a": "BIOS Lock",
+        "b": "Secure Boot",
+        "c": "Root Access",
+        "d": "TPM"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 111,
+      "unidad": "UT6",
+      "enunciado": "¿Qué entorno aislado protege operaciones criptográficas dentro del procesador?",
+      "opciones": {
+        "a": "TEE",
+        "b": "Sandbox",
+        "c": "Debug",
+        "d": "BIOS"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 112,
+      "unidad": "UT6",
+      "enunciado": "¿Qué función permite eliminar remotamente datos corporativos en caso de pérdida?",
+      "opciones": {
+        "a": "Desinstalación masiva",
+        "b": "Bloqueo biométrico",
+        "c": "Borrado remoto",
+        "d": "Factory reboot"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 113,
+      "unidad": "UT6",
+      "enunciado": "¿Qué servicio de gestión móvil permite separar datos personales y corporativos?",
+      "opciones": {
+        "a": "SIEM",
+        "b": "VPN",
+        "c": "MAM",
+        "d": "IDS"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 114,
+      "unidad": "UT6",
+      "enunciado": "¿Qué mecanismo protege la confidencialidad de las comunicaciones IoT?",
+      "opciones": {
+        "a": "Cifrado TLS",
+        "b": "Hash MD5",
+        "c": "NAT",
+        "d": "ACL"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 115,
+      "unidad": "UT6",
+      "enunciado": "¿Qué práctica reduce el riesgo de explotación por firmware desactualizado?",
+      "opciones": {
+        "a": "Reinicio forzado",
+        "b": "Actualización OTA",
+        "c": "Reinicio periódico",
+        "d": "Desactivación de red"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 116,
+      "unidad": "UT6",
+      "enunciado": "¿Qué acción inicial debe realizarse ante un dispositivo comprometido?",
+      "opciones": {
+        "a": "Restauración",
+        "b": "Aislamiento",
+        "c": "Eliminación",
+        "d": "Reconfiguración"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 117,
+      "unidad": "UT6",
+      "enunciado": "¿Qué herramienta facilita la gestión centralizada de dispositivos móviles?",
+      "opciones": {
+        "a": "MDM",
+        "b": "DHCP",
+        "c": "DNS",
+        "d": "IDS"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 118,
+      "unidad": "UT6",
+      "enunciado": "¿Qué tipo de borrado elimina solo los datos corporativos y mantiene los personales?",
+      "opciones": {
+        "a": "Borrado selectivo",
+        "b": "Borrado completo",
+        "c": "Wipe factory",
+        "d": "Reset parcial"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 119,
+      "unidad": "UT6",
+      "enunciado": "¿Qué componente de red IoT actúa como puente hacia Internet?",
+      "opciones": {
+        "a": "Switch",
+        "b": "Bridge",
+        "c": "Gateway",
+        "d": "Router"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 120,
+      "unidad": "UT6",
+      "enunciado": "¿Qué entorno técnico permite registrar mediciones del arranque para detectar manipulaciones?",
+      "opciones": {
+        "a": "BIOS Boot",
+        "b": "Measured Boot",
+        "c": "Fast Boot",
+        "d": "Dynamic Boot"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 121,
+      "unidad": "UT7",
+      "enunciado": "¿Qué documento define los principios y directrices generales de seguridad en una organización?",
+      "opciones": {
+        "a": "Guía",
+        "b": "Instructivo",
+        "c": "Política de seguridad",
+        "d": "Procedimiento"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 122,
+      "unidad": "UT7",
+      "enunciado": "¿Qué tipo de documento especifica requisitos técnicos mínimos para cumplir controles?",
+      "opciones": {
+        "a": "Política",
+        "b": "Plan",
+        "c": "Estándar",
+        "d": "Informe"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 123,
+      "unidad": "UT7",
+      "enunciado": "¿Qué documento detalla los pasos operativos para ejecutar una tarea de seguridad?",
+      "opciones": {
+        "a": "Plan",
+        "b": "Informe",
+        "c": "Política",
+        "d": "Procedimiento"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 124,
+      "unidad": "UT7",
+      "enunciado": "¿Qué tipo de documento ofrece recomendaciones y buenas prácticas?",
+      "opciones": {
+        "a": "Guía",
+        "b": "Norma",
+        "c": "Estándar",
+        "d": "Política"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 125,
+      "unidad": "UT7",
+      "enunciado": "¿Qué proceso asegura la coherencia y el historial de cambios en la documentación?",
+      "opciones": {
+        "a": "Monitoreo",
+        "b": "Cifrado",
+        "c": "Versionado",
+        "d": "Autenticación"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 126,
+      "unidad": "UT7",
+      "enunciado": "¿Qué base de datos contiene información de activos tecnológicos y sus relaciones?",
+      "opciones": {
+        "a": "SQL",
+        "b": "CMDB",
+        "c": "LDAP",
+        "d": "SIEM"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 127,
+      "unidad": "UT7",
+      "enunciado": "¿Qué documento lista los controles aplicables y su estado de implementación?",
+      "opciones": {
+        "a": "Plan CAPA",
+        "b": "KPI",
+        "c": "Plan estratégico",
+        "d": "SoA"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 128,
+      "unidad": "UT7",
+      "enunciado": "¿Qué análisis identifica las diferencias entre la situación actual y los requisitos normativos?",
+      "opciones": {
+        "a": "Monitoreo",
+        "b": "Gap analysis",
+        "c": "Auditoría",
+        "d": "Benchmarking"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 129,
+      "unidad": "UT7",
+      "enunciado": "¿Qué herramienta de mejora continua se basa en las fases Plan-Do-Check-Act?",
+      "opciones": {
+        "a": "CAPA",
+        "b": "ROI",
+        "c": "PDCA",
+        "d": "CMDB"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 130,
+      "unidad": "UT7",
+      "enunciado": "¿Qué tipo de indicador mide el rendimiento de los controles de seguridad?",
+      "opciones": {
+        "a": "SLA",
+        "b": "ROI",
+        "c": "KRI",
+        "d": "KPI"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 131,
+      "unidad": "UT7",
+      "enunciado": "¿Qué proceso aborda no conformidades detectadas mediante soluciones técnicas o procedimentales?",
+      "opciones": {
+        "a": "Acción correctiva",
+        "b": "Auditoría",
+        "c": "Acción preventiva",
+        "d": "Gap analysis"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 132,
+      "unidad": "UT7",
+      "enunciado": "¿Qué tipo de acción busca evitar la aparición futura de incidentes?",
+      "opciones": {
+        "a": "Reactiva",
+        "b": "Documental",
+        "c": "Correctiva",
+        "d": "Preventiva"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 133,
+      "unidad": "UT7",
+      "enunciado": "¿Qué categoría de acción debe priorizarse ante riesgos críticos?",
+      "opciones": {
+        "a": "Crítica",
+        "b": "Baja",
+        "c": "Negligible",
+        "d": "Media"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 134,
+      "unidad": "UT7",
+      "enunciado": "¿Qué tipo de iniciativa genera beneficios inmediatos y de rápida ejecución?",
+      "opciones": {
+        "a": "Estratégica",
+        "b": "Quick win",
+        "c": "Planificada",
+        "d": "Preventiva"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 135,
+      "unidad": "UT7",
+      "enunciado": "¿Qué herramienta permite generar automáticamente informes de seguridad?",
+      "opciones": {
+        "a": "LDAP",
+        "b": "SIEM",
+        "c": "CMDB",
+        "d": "VPN"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 136,
+      "unidad": "UT7",
+      "enunciado": "¿Qué plataforma integra documentación, flujos de trabajo y auditoría?",
+      "opciones": {
+        "a": "VPN",
+        "b": "DHCP",
+        "c": "ITSM",
+        "d": "SIEM"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 137,
+      "unidad": "UT7",
+      "enunciado": "¿Qué ciclo operativo de mejora continua utiliza indicadores KPI/KRI?",
+      "opciones": {
+        "a": "ROI",
+        "b": "RACI",
+        "c": "PDCA",
+        "d": "SWOT"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 138,
+      "unidad": "UT7",
+      "enunciado": "¿Qué documento presenta los hallazgos y planes de remediación tras una auditoría?",
+      "opciones": {
+        "a": "Estándar",
+        "b": "Informe de auditoría",
+        "c": "Política",
+        "d": "CMDB"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 139,
+      "unidad": "UT7",
+      "enunciado": "¿Qué herramienta facilita la colaboración documental con control de versiones?",
+      "opciones": {
+        "a": "VPN",
+        "b": "Wiki corporativa",
+        "c": "SIEM",
+        "d": "Proxy"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 140,
+      "unidad": "UT7",
+      "enunciado": "¿Qué plan define las acciones de seguridad a corto, medio y largo plazo?",
+      "opciones": {
+        "a": "Plan de continuidad",
+        "b": "Roadmap de seguridad",
+        "c": "CMDB",
+        "d": "Política de acceso"
+      },
+      "respuesta_correcta": "b"
+    }
+  ]
+}

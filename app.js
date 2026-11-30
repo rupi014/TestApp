@@ -15,6 +15,7 @@ const SUBJECT_GROUPS = [
 const ASIR_SEMESTERS = [
   { key: 's1', name: 'Semestre 1', description: 'Primer cuatrimestre del ciclo', icon: '1️⃣', color: '#3b82f6' },
   { key: 's2', name: 'Semestre 2', description: 'Segundo cuatrimestre del ciclo', icon: '2️⃣', color: '#6366f1' },
+  { key: 'otros', name: 'Otros Semestres', description: 'Asignaturas de otros semestres', icon: '📚', color: '#14b8a6' },
 ];
 
 const QUESTIONS_BASE = 'data/preguntas';
@@ -32,6 +33,9 @@ const SUBJECTS = [
   { key: 'gbbdd', name: 'Gestión de BBDD',                        abbr: 'GBBDD',   file: 'gest-bbdd.json',             icon: '📊', color: '#2563eb', group: 'asir', semester: 's2' },
   { key: 'par',   name: 'Planificación y Admin. de Redes',        abbr: 'PAR',     file: 'plan-redes.json',            icon: '🛜', color: '#0ea5e9', group: 'asir', semester: 's2' },
   { key: 'sad',   name: 'Seguridad y Alta Disponibilidad',        abbr: 'SAD',     file: 'sad.json',                   icon: '🛡️', color: '#dc2626', group: 'asir', semester: 's2' },
+  { key: 'ipeii', name: 'Itinerario Personal de Empleabilidad II', abbr: 'IPEII',  file: 'ipeii.json',                 icon: '🧭', color: '#d97706', group: 'asir', semester: 'otros' },
+  { key: 'ssrs',  name: 'Seguridad en Sistemas, Redes y Servicios', abbr: 'SSRS',  file: 'seg-ssrs.json',              icon: '🔐', color: '#b91c1c', group: 'asir', semester: 'otros' },
+  { key: 'ing',   name: 'Inglés Profesional',                     abbr: 'ING',     file: 'ingles.json',                icon: '🇬🇧', color: '#0d9488', group: 'asir', semester: 'otros' },
   { key: 'com',    name: 'Comun',                                  abbr: 'COM',     file: 'comun.json',                 icon: '🏥', color: '#14b8a6', group: 'osakidetza' },
   { key: 'cel',    name: 'Celador',                                abbr: 'CELA',    file: 'celador.json',               icon: '🧑‍⚕️', color: '#f59e0b', group: 'osakidetza' },
   { key: 'auxenf', name: 'Auxiliar de Enfermería',                 abbr: 'AUXENF',  file: 'auxiliar-enfermeria.json',   icon: '🩺', color: '#e11d48', group: 'osakidetza' },

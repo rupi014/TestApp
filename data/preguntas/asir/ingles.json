@@ -1,0 +1,1446 @@
+{
+  "simulacro": "Autoevaluaciones UT1-UT6 - Inglés Profesional (GS)",
+  "total_preguntas": 120,
+  "preguntas": [
+    {
+      "numero": 1,
+      "unidad": "UT1",
+      "enunciado": "What does “hands-on experience” mean in a professional context?",
+      "opciones": {
+        "a": "Practical work-related experience",
+        "b": "Reading technical manuals",
+        "c": "Volunteering outside the company",
+        "d": "Learning through games"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 2,
+      "unidad": "UT1",
+      "enunciado": "Which of these is a formal email opening?",
+      "opciones": {
+        "a": "Dear Mr. Johnson,",
+        "b": "Hello buddy,",
+        "c": "Hi there!",
+        "d": "Hey, what’s up?"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 3,
+      "unidad": "UT1",
+      "enunciado": "How do you introduce yourself in a professional conversation?",
+      "opciones": {
+        "a": "My name is Ana. I work in logistics.",
+        "b": "Hello! Long time no see!",
+        "c": "What’s your job again?",
+        "d": "Guess who I am?"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 4,
+      "unidad": "UT1",
+      "enunciado": "Which expression is a polite request?",
+      "opciones": {
+        "a": "Could you send me the report, please?",
+        "b": "I want that report.",
+        "c": "Give me the report now.",
+        "d": "You send me the report."
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 5,
+      "unidad": "UT1",
+      "enunciado": "What is the correct word order in this sentence?",
+      "opciones": {
+        "a": "Starts she at 9 o’clock work.",
+        "b": "At 9 o’clock she work starts.",
+        "c": "She starts work at 9 o’clock.",
+        "d": "Work at 9 o’clock starts she."
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 6,
+      "unidad": "UT1",
+      "enunciado": "Which sentence is correct?",
+      "opciones": {
+        "a": "I check the inventory now.",
+        "b": "I checking the inventory now.",
+        "c": "I’m checking the inventory now.",
+        "d": "I’m check the inventory now."
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 7,
+      "unidad": "UT1",
+      "enunciado": "Choose the correct response to: “Can I help you?”",
+      "opciones": {
+        "a": "No problem, thank you.",
+        "b": "What are you talking about?",
+        "c": "Yes, I need some information.",
+        "d": "I’m fine, go away."
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 8,
+      "unidad": "UT1",
+      "enunciado": "What is the correct preposition in this sentence? “The meeting is ___ Monday.”",
+      "opciones": {
+        "a": "at",
+        "b": "on",
+        "c": "by",
+        "d": "in"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 9,
+      "unidad": "UT1",
+      "enunciado": "Which word is a job-related verb?",
+      "opciones": {
+        "a": "Deliver",
+        "b": "Carefully",
+        "c": "Orange",
+        "d": "Beautiful"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 10,
+      "unidad": "UT1",
+      "enunciado": "What does “I look forward to your reply” mean in an email?",
+      "opciones": {
+        "a": "I’m going to ignore your message.",
+        "b": "Goodbye forever.",
+        "c": "I hope you answer me soon.",
+        "d": "This message is confusing."
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 11,
+      "unidad": "UT1",
+      "enunciado": "Choose the correct sentence using a modal verb for obligation.",
+      "opciones": {
+        "a": "You maybe wear safety shoes.",
+        "b": "You don’t should wear safety shoes.",
+        "c": "You can’t to wear safety shoes.",
+        "d": "You must wear safety shoes."
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 12,
+      "unidad": "UT1",
+      "enunciado": "What does “confirm an appointment” mean?",
+      "opciones": {
+        "a": "Cancel the meeting",
+        "b": "Say that the meeting will happen",
+        "c": "Change the meeting place",
+        "d": "Forget the meeting"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 13,
+      "unidad": "UT1",
+      "enunciado": "Which sentence uses a possessive adjective correctly?",
+      "opciones": {
+        "a": "This is me folder.",
+        "b": "This is mine folder.",
+        "c": "This is I folder.",
+        "d": "This is my folder."
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 14,
+      "unidad": "UT1",
+      "enunciado": "What is the correct quantifier in this sentence? “There are ___ reports on the table.”",
+      "opciones": {
+        "a": "many",
+        "b": "a",
+        "c": "any",
+        "d": "much"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 15,
+      "unidad": "UT1",
+      "enunciado": "Choose the correct use of “should”:",
+      "opciones": {
+        "a": "You should checking the document.",
+        "b": "You should check the document before sending it.",
+        "c": "You shoulded check the document.",
+        "d": "You should to check the document."
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 16,
+      "unidad": "UT1",
+      "enunciado": "In which sentence is the vocabulary used in a professional way?",
+      "opciones": {
+        "a": "The technician repaired the engine yesterday.",
+        "b": "The technician played football yesterday.",
+        "c": "The technician loves pizza.",
+        "d": "The technician watched TV."
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 17,
+      "unidad": "UT1",
+      "enunciado": "What does “attached” mean in an email?",
+      "opciones": {
+        "a": "The email is urgent",
+        "b": "The message is finished",
+        "c": "The sender is online",
+        "d": "A document is included"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 18,
+      "unidad": "UT1",
+      "enunciado": "What is the correct phrase to end a formal email?",
+      "opciones": {
+        "a": "See ya later!",
+        "b": "Thanks mate,",
+        "c": "Bye bye,",
+        "d": "Best regards,"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 19,
+      "unidad": "UT1",
+      "enunciado": "Choose the correct demonstrative pronoun: “___ files are ready to print.”",
+      "opciones": {
+        "a": "That",
+        "b": "These",
+        "c": "This",
+        "d": "Those one"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 20,
+      "unidad": "UT1",
+      "enunciado": "What is the formal way to offer help?",
+      "opciones": {
+        "a": "I don’t care.",
+        "b": "What do you want?",
+        "c": "Shall I help you with the order?",
+        "d": "Do it now or not."
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 21,
+      "unidad": "UT2",
+      "enunciado": "What is the main purpose of an instruction manual?",
+      "opciones": {
+        "a": "To explain how to complete a task",
+        "b": "To advertise a product",
+        "c": "To invite someone to an event",
+        "d": "To share personal opinions"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 22,
+      "unidad": "UT2",
+      "enunciado": "What does the word “delivery” usually refer to in a workplace context?",
+      "opciones": {
+        "a": "A job interview",
+        "b": "The arrival of goods or materials",
+        "c": "A scheduled break",
+        "d": "A phone call with a client"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 23,
+      "unidad": "UT2",
+      "enunciado": "What is the past simple of the verb “send”?",
+      "opciones": {
+        "a": "Sented",
+        "b": "Send",
+        "c": "Sended",
+        "d": "Sent"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 24,
+      "unidad": "UT2",
+      "enunciado": "Which sentence is correct in past simple?",
+      "opciones": {
+        "a": "I have check the report yesterday.",
+        "b": "I checks the report yesterday.",
+        "c": "I am checking the report yesterday.",
+        "d": "I checked the report yesterday."
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 25,
+      "unidad": "UT2",
+      "enunciado": "What is a professional way to begin an email?",
+      "opciones": {
+        "a": "Dear Mr. López,",
+        "b": "What’s up?",
+        "c": "Hey buddy!",
+        "d": "Yo!"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 26,
+      "unidad": "UT2",
+      "enunciado": "In a professional glossary, what should each entry include?",
+      "opciones": {
+        "a": "Word only",
+        "b": "Word, favourite emoji, music",
+        "c": "Translation in three languages",
+        "d": "Word, meaning, example"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 27,
+      "unidad": "UT2",
+      "enunciado": "What is the correct structure for a short workplace email?",
+      "opciones": {
+        "a": "Image – Greeting – Link",
+        "b": "Greeting – Message – Closing",
+        "c": "Title – Signature – Address",
+        "d": "Message – Closing – Title"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 28,
+      "unidad": "UT2",
+      "enunciado": "What does “shift” mean in a professional schedule?",
+      "opciones": {
+        "a": "The time you start and finish work",
+        "b": "The cleaning task",
+        "c": "The training room",
+        "d": "The break time"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 29,
+      "unidad": "UT2",
+      "enunciado": "Choose the correct sentence using a time marker:",
+      "opciones": {
+        "a": "I finish checklist two hour.",
+        "b": "I finished the checklist two hours ago.",
+        "c": "I finish the checklist two hours ago.",
+        "d": "I am finishing the checklist ago."
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 30,
+      "unidad": "UT2",
+      "enunciado": "What is the correct way to ask for clarification?",
+      "opciones": {
+        "a": "Repeat!",
+        "b": "Could you please repeat that?",
+        "c": "Say again!",
+        "d": "What?"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 31,
+      "unidad": "UT2",
+      "enunciado": "In the sentence “They repaired the machine,” what is the verb tense?",
+      "opciones": {
+        "a": "Present Continuous",
+        "b": "Past Simple",
+        "c": "Future",
+        "d": "Present Simple"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 32,
+      "unidad": "UT2",
+      "enunciado": "Choose the correct sentence using vocabulary from the unit:",
+      "opciones": {
+        "a": "The technician will be cables.",
+        "b": "The technician singing the cables.",
+        "c": "The technician inspection cables.",
+        "d": "The technician inspected the cables."
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 33,
+      "unidad": "UT2",
+      "enunciado": "What kind of document is used to register a workplace incident?",
+      "opciones": {
+        "a": "Poster",
+        "b": "Invitation",
+        "c": "Menu",
+        "d": "Report"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 34,
+      "unidad": "UT2",
+      "enunciado": "Choose a suitable phrase to end a professional message:",
+      "opciones": {
+        "a": "Luv u",
+        "b": "Cheers mate",
+        "c": "Kind regards",
+        "d": "See ya"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 35,
+      "unidad": "UT2",
+      "enunciado": "What is “scanning” in reading?",
+      "opciones": {
+        "a": "Ignoring the whole text",
+        "b": "Searching for specific information",
+        "c": "Reading every word slowly",
+        "d": "Reading aloud for fun"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 36,
+      "unidad": "UT2",
+      "enunciado": "Choose the correct use of a workplace verb:",
+      "opciones": {
+        "a": "We receives the order last Monday.",
+        "b": "We received the order last Monday.",
+        "c": "We getted the order last Monday.",
+        "d": "We was received the order last Monday."
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 37,
+      "unidad": "UT2",
+      "enunciado": "What type of word is “finally” in this sentence: “Finally, complete the form.”?",
+      "opciones": {
+        "a": "Preposition",
+        "b": "Noun",
+        "c": "Adjective",
+        "d": "Sequencing connector"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 38,
+      "unidad": "UT2",
+      "enunciado": "Which sentence shows correct structure in a report?",
+      "opciones": {
+        "a": "The team complete the project on time.",
+        "b": "The team completed the project on time.",
+        "c": "Project team on time complete.",
+        "d": "The project was time completed."
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 39,
+      "unidad": "UT2",
+      "enunciado": "What does “Dear Sir or Madam” indicate?",
+      "opciones": {
+        "a": "Very informal style",
+        "b": "Formal greeting",
+        "c": "Subject title",
+        "d": "Close friendship"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 40,
+      "unidad": "UT2",
+      "enunciado": "Which tool is best for checking vocabulary meaning in context?",
+      "opciones": {
+        "a": "Photoshop",
+        "b": "Netflix",
+        "c": "Instagram",
+        "d": "Cambridge Dictionary"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 41,
+      "unidad": "UT3",
+      "enunciado": "Which sentence uses the Present Simple correctly in a workplace context?",
+      "opciones": {
+        "a": "She manages the customer database.",
+        "b": "She is manage the customer database.",
+        "c": "She managing the customer database.",
+        "d": "She managed the customer database."
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 42,
+      "unidad": "UT3",
+      "enunciado": "Which connector best introduces the first step of a process?",
+      "opciones": {
+        "a": "Then",
+        "b": "After that",
+        "c": "Finally",
+        "d": "First"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 43,
+      "unidad": "UT3",
+      "enunciado": "What is the correct polite request in a formal register?",
+      "opciones": {
+        "a": "Can you send report now?",
+        "b": "Give me the report.",
+        "c": "You send me the report now?",
+        "d": "Could you please send me the report?"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 44,
+      "unidad": "UT3",
+      "enunciado": "Which sentence contains a passive construction?",
+      "opciones": {
+        "a": "He submits the report every Friday.",
+        "b": "Submit the report now.",
+        "c": "They submitting the report.",
+        "d": "The report is submitted every Friday."
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 45,
+      "unidad": "UT3",
+      "enunciado": "Choose the correct modal for polite permission.",
+      "opciones": {
+        "a": "I leaving now.",
+        "b": "I have to leave early.",
+        "c": "I must leave early.",
+        "d": "Could I leave a bit earlier today?"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 46,
+      "unidad": "UT3",
+      "enunciado": "Which expression is appropriate for opening a formal meeting?",
+      "opciones": {
+        "a": "What’s up everyone?",
+        "b": "Hello, okay let’s go.",
+        "c": "Hey guys, let’s start.",
+        "d": "Good morning, thank you all for coming."
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 47,
+      "unidad": "UT3",
+      "enunciado": "What expression shows disagreement politely?",
+      "opciones": {
+        "a": "I get your point, but I have a different opinion.",
+        "b": "You are not right.",
+        "c": "No, I don’t like it.",
+        "d": "That’s wrong."
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 48,
+      "unidad": "UT3",
+      "enunciado": "Select the correct use of sequencing connectors.",
+      "opciones": {
+        "a": "File log, then it upload.",
+        "b": "First, log in. Then, upload the file.",
+        "c": "Uploading is first.",
+        "d": "Upload file. Then first."
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 49,
+      "unidad": "UT3",
+      "enunciado": "What would you say to close a professional phone call?",
+      "opciones": {
+        "a": "So that’s it.",
+        "b": "Later!",
+        "c": "Thank you for your time. Have a nice day.",
+        "d": "Okay, bye."
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 50,
+      "unidad": "UT3",
+      "enunciado": "Which of these expressions is informal?",
+      "opciones": {
+        "a": "I’m off now, see you later!",
+        "b": "Could I step out for a moment?",
+        "c": "May I take a short break?",
+        "d": "I would like to leave now, if that’s okay."
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 51,
+      "unidad": "UT3",
+      "enunciado": "Which phrase uses Present Continuous correctly in context?",
+      "opciones": {
+        "a": "I’m updating the inventory now.",
+        "b": "I updating now.",
+        "c": "I update the inventory now.",
+        "d": "I am update the inventory."
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 52,
+      "unidad": "UT3",
+      "enunciado": "Choose the correct job interview answer using Present Perfect.",
+      "opciones": {
+        "a": "I’ve worked in a logistics company for two years.",
+        "b": "I have working in logistics two years.",
+        "c": "I worked logistics.",
+        "d": "I work in a logistics company two years."
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 53,
+      "unidad": "UT3",
+      "enunciado": "What connector best introduces a contrasting idea?",
+      "opciones": {
+        "a": "Because",
+        "b": "For example",
+        "c": "However",
+        "d": "First"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 54,
+      "unidad": "UT3",
+      "enunciado": "Which is a correct polite offer?",
+      "opciones": {
+        "a": "Would you like a cup of coffee?",
+        "b": "You want coffee?",
+        "c": "I give you coffee?",
+        "d": "Take a coffee."
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 55,
+      "unidad": "UT3",
+      "enunciado": "Which is a polite way to ask for repetition?",
+      "opciones": {
+        "a": "Repeat that!",
+        "b": "What you say?",
+        "c": "Say again.",
+        "d": "Sorry, could you repeat that please?"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 56,
+      "unidad": "UT3",
+      "enunciado": "Which is a correct passive sentence using Present Perfect?",
+      "opciones": {
+        "a": "The product has been delivered.",
+        "b": "Has been deliver the product.",
+        "c": "It delivers already.",
+        "d": "The product delivered."
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 57,
+      "unidad": "UT3",
+      "enunciado": "Which phrase is commonly used in a job interview?",
+      "opciones": {
+        "a": "I like stuff.",
+        "b": "I’m very motivated and enjoy learning.",
+        "c": "I just here to try.",
+        "d": "I don’t know what to say."
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 58,
+      "unidad": "UT3",
+      "enunciado": "What expression shows willingness to help in the workplace?",
+      "opciones": {
+        "a": "Not my job.",
+        "b": "I’d be happy to assist you.",
+        "c": "I don’t want to help.",
+        "d": "Ask someone else."
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 59,
+      "unidad": "UT3",
+      "enunciado": "Choose the correct polite request using “Would you mind…?”",
+      "opciones": {
+        "a": "Explain it again, please.",
+        "b": "Would you mind explaining it again?",
+        "c": "Would you mind to explain it again?",
+        "d": "Do you explain again please?"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 60,
+      "unidad": "UT3",
+      "enunciado": "Which is the best closing for a mini-presentation?",
+      "opciones": {
+        "a": "That’s all from me. Thank you for listening.",
+        "b": "No more to say.",
+        "c": "So bye.",
+        "d": "Okay, I’m done."
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 61,
+      "unidad": "UT4",
+      "enunciado": "What is the correct structure for a professional email?",
+      "opciones": {
+        "a": "Body – Signature – Title – Greeting",
+        "b": "Signature – Introduction – Link – Conclusion",
+        "c": "Subject – Address – Chart – Salutation",
+        "d": "Greeting – Purpose – Details – Closing – Signature"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 62,
+      "unidad": "UT4",
+      "enunciado": "Which sentence correctly uses Present Perfect in a report?",
+      "opciones": {
+        "a": "We completed the safety inspection tomorrow.",
+        "b": "We have completed the safety inspection.",
+        "c": "We are complete the safety inspection.",
+        "d": "We completes the safety inspection."
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 63,
+      "unidad": "UT4",
+      "enunciado": "Choose the best formal request for a professional email.",
+      "opciones": {
+        "a": "I want that report fast.",
+        "b": "I would appreciate it if you could send the report.",
+        "c": "Can you give me that thing soon?",
+        "d": "Send me the report right now."
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 64,
+      "unidad": "UT4",
+      "enunciado": "What’s the correct past simple sentence in a report?",
+      "opciones": {
+        "a": "The technician has repairing the equipment.",
+        "b": "The technician repairs the equipment yesterday.",
+        "c": "The technician was repairing the equipment tomorrow.",
+        "d": "The technician repaired the equipment yesterday."
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 65,
+      "unidad": "UT4",
+      "enunciado": "What word best replaces “a lot of” in formal writing?",
+      "opciones": {
+        "a": "Heaps",
+        "b": "Loads",
+        "c": "Numerous",
+        "d": "Tons"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 66,
+      "unidad": "UT4",
+      "enunciado": "Choose the correct spelling in a professional context.",
+      "opciones": {
+        "a": "Received",
+        "b": "Recive",
+        "c": "Receved",
+        "d": "Recieved"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 67,
+      "unidad": "UT4",
+      "enunciado": "Which sentence uses a correct sequencing connector?",
+      "opciones": {
+        "a": "First, check the container label.",
+        "b": "Firsted, check label.",
+        "c": "You should checking the container label firstly.",
+        "d": "Checking first container label."
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 68,
+      "unidad": "UT4",
+      "enunciado": "Which email closing is most appropriate in formal writing?",
+      "opciones": {
+        "a": "Cheers",
+        "b": "Kind regards",
+        "c": "Bye bye",
+        "d": "Later"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 69,
+      "unidad": "UT4",
+      "enunciado": "Which pronoun is possessive?",
+      "opciones": {
+        "a": "These folders are them",
+        "b": "These folders are their",
+        "c": "These folders are theirs",
+        "d": "These folders are they"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 70,
+      "unidad": "UT4",
+      "enunciado": "What is the best opening for a formal message?",
+      "opciones": {
+        "a": "I hope this message finds you well.",
+        "b": "Hey! How’s it going?",
+        "c": "Hiya, it’s me.",
+        "d": "Yo! Need something from you."
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 71,
+      "unidad": "UT4",
+      "enunciado": "What type of sentence is “We deliver products every day”?",
+      "opciones": {
+        "a": "Present Simple",
+        "b": "Past Simple",
+        "c": "Present Continuous",
+        "d": "Present Perfect"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 72,
+      "unidad": "UT4",
+      "enunciado": "Choose the correct layout order for a delivery note.",
+      "opciones": {
+        "a": "Title – Reference – Text – Greetings",
+        "b": "Company – Subject – Contents – Closing",
+        "c": "Topic – Body – Footer – Address",
+        "d": "Date – Client – Products – Comments – Signature"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 73,
+      "unidad": "UT4",
+      "enunciado": "What is a professional synonym for “help”?",
+      "opciones": {
+        "a": "Hold",
+        "b": "Aidy",
+        "c": "Fix",
+        "d": "Assist"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 74,
+      "unidad": "UT4",
+      "enunciado": "Which verb tense fits: “The client ___ a complaint this morning”?",
+      "opciones": {
+        "a": "Has file",
+        "b": "Filed",
+        "c": "Filing",
+        "d": "Files"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 75,
+      "unidad": "UT4",
+      "enunciado": "What is the correct demonstrative pronoun in: “___ report is urgent”?",
+      "opciones": {
+        "a": "That one",
+        "b": "This",
+        "c": "These",
+        "d": "It’s"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 76,
+      "unidad": "UT4",
+      "enunciado": "Which word fits a professional tone?",
+      "opciones": {
+        "a": "Request",
+        "b": "Get",
+        "c": "Ask for",
+        "d": "Want"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 77,
+      "unidad": "UT4",
+      "enunciado": "Choose the most coherent sentence.",
+      "opciones": {
+        "a": "Form done is.",
+        "b": "The form is completed and signed.",
+        "c": "Form was and signed.",
+        "d": "It did sign and complete."
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 78,
+      "unidad": "UT4",
+      "enunciado": "What connector best expresses consequence?",
+      "opciones": {
+        "a": "So that",
+        "b": "Therefore",
+        "c": "While",
+        "d": "But"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 79,
+      "unidad": "UT4",
+      "enunciado": "Which is an example of a formal apology in writing?",
+      "opciones": {
+        "a": "I apologise for the delay.",
+        "b": "Oops, didn’t mean that.",
+        "c": "Sorry for that.",
+        "d": "My bad."
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 80,
+      "unidad": "UT4",
+      "enunciado": "Which of these is a correct use of Present Perfect?",
+      "opciones": {
+        "a": "The manager had approve it.",
+        "b": "The manager has approved the budget.",
+        "c": "The manager was approved.",
+        "d": "The manager approves the budget yesterday."
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 81,
+      "unidad": "UT5",
+      "enunciado": "I __ review my notes after dinner every day.",
+      "opciones": {
+        "a": "usually",
+        "b": "usual",
+        "c": "used",
+        "d": "usefully"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 82,
+      "unidad": "UT5",
+      "enunciado": "She suggested __ the video before the quiz.",
+      "opciones": {
+        "a": "to watch",
+        "b": "watch",
+        "c": "to watching",
+        "d": "watching"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 83,
+      "unidad": "UT5",
+      "enunciado": "They __ finish the vocabulary task on time if they focus.",
+      "opciones": {
+        "a": "would",
+        "b": "going to",
+        "c": "shall",
+        "d": "will"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 84,
+      "unidad": "UT5",
+      "enunciado": "You should __ a glossary with professional terms.",
+      "opciones": {
+        "a": "creates",
+        "b": "creating",
+        "c": "create",
+        "d": "to create"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 85,
+      "unidad": "UT5",
+      "enunciado": "I’m __ to start an online course next week.",
+      "opciones": {
+        "a": "shall",
+        "b": "will",
+        "c": "would",
+        "d": "going"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 86,
+      "unidad": "UT5",
+      "enunciado": "We avoided __ long texts in the beginning.",
+      "opciones": {
+        "a": "read",
+        "b": "to read",
+        "c": "to reading",
+        "d": "reading"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 87,
+      "unidad": "UT5",
+      "enunciado": "He needs to __ his time better during the week.",
+      "opciones": {
+        "a": "manages",
+        "b": "managing",
+        "c": "manage",
+        "d": "management"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 88,
+      "unidad": "UT5",
+      "enunciado": "Look at those clouds! It’s __ to rain soon.",
+      "opciones": {
+        "a": "shall",
+        "b": "will",
+        "c": "might",
+        "d": "going"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 89,
+      "unidad": "UT5",
+      "enunciado": "If you __ every day, your grammar will improve.",
+      "opciones": {
+        "a": "practising",
+        "b": "practises",
+        "c": "practise",
+        "d": "practised"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 90,
+      "unidad": "UT5",
+      "enunciado": "We __ finish the task before 6 if we don’t focus.",
+      "opciones": {
+        "a": "won’t",
+        "b": "wouldn’t",
+        "c": "don’t",
+        "d": "can’t"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 91,
+      "unidad": "UT5",
+      "enunciado": "The instructions were not very __. I couldn’t follow them.",
+      "opciones": {
+        "a": "clear",
+        "b": "clearly",
+        "c": "clearness",
+        "d": "clarify"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 92,
+      "unidad": "UT5",
+      "enunciado": "He always __ his vocabulary in a personal journal.",
+      "opciones": {
+        "a": "organising",
+        "b": "organised",
+        "c": "organises",
+        "d": "organisation"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 93,
+      "unidad": "UT5",
+      "enunciado": "I recommend __ a digital dictionary like Cambridge.",
+      "opciones": {
+        "a": "using",
+        "b": "use",
+        "c": "to using",
+        "d": "used"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 94,
+      "unidad": "UT5",
+      "enunciado": "We’ll have problems understanding if we __ the audio again.",
+      "opciones": {
+        "a": "didn’t play",
+        "b": "won’t play",
+        "c": "not play",
+        "d": "don’t play"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 95,
+      "unidad": "UT5",
+      "enunciado": "The tool you use must be __ and accurate.",
+      "opciones": {
+        "a": "reliance",
+        "b": "reliably",
+        "c": "rely",
+        "d": "reliable"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 96,
+      "unidad": "UT5",
+      "enunciado": "You __ practise if you want to reach your goals.",
+      "opciones": {
+        "a": "could",
+        "b": "may",
+        "c": "shall",
+        "d": "should"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 97,
+      "unidad": "UT5",
+      "enunciado": "She __ to join the course before checking the reviews.",
+      "opciones": {
+        "a": "decided",
+        "b": "was decide",
+        "c": "has decide",
+        "d": "decide"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 98,
+      "unidad": "UT5",
+      "enunciado": "Choose the correct option: I created a list of terms with the suffix __.",
+      "opciones": {
+        "a": "-ing",
+        "b": "-ment",
+        "c": "-ful",
+        "d": "-ly"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 99,
+      "unidad": "UT5",
+      "enunciado": "Please __ the app and follow the instructions.",
+      "opciones": {
+        "a": "open",
+        "b": "opens",
+        "c": "to open",
+        "d": "opening"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 100,
+      "unidad": "UT5",
+      "enunciado": "You __ use this planner to organise your learning routine.",
+      "opciones": {
+        "a": "can",
+        "b": "may to",
+        "c": "musted",
+        "d": "have can"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 101,
+      "unidad": "UT6",
+      "enunciado": "Which sentence is in the passive voice?",
+      "opciones": {
+        "a": "They are packing the order now.",
+        "b": "The company sent me an email.",
+        "c": "The shop will send the phone tomorrow.",
+        "d": "A confirmation email was sent to me."
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 102,
+      "unidad": "UT6",
+      "enunciado": "Choose the best passive form: “The package _______ on time yesterday.”",
+      "opciones": {
+        "a": "delivers",
+        "b": "was delivered",
+        "c": "is delivering",
+        "d": "delivered"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 103,
+      "unidad": "UT6",
+      "enunciado": "Which passive sentence is correct for a complaint?",
+      "opciones": {
+        "a": "The customers promise a replacement.",
+        "b": "The company promised a replacement.",
+        "c": "A replacement was promised, but not received.",
+        "d": "A replacement promised by them."
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 104,
+      "unidad": "UT6",
+      "enunciado": "Why is the passive voice often used in reports or complaints?",
+      "opciones": {
+        "a": "Because active voice is not allowed",
+        "b": "To focus on the actions instead of the person",
+        "c": "To write faster and shorter",
+        "d": "To make the text more personal"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 105,
+      "unidad": "UT6",
+      "enunciado": "How should you begin a formal letter when you don’t know the name of the person?",
+      "opciones": {
+        "a": "Hi there,",
+        "b": "Hello,",
+        "c": "Dear Sir or Madam,",
+        "d": "Dear friend,"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 106,
+      "unidad": "UT6",
+      "enunciado": "Which ending is correct after “Dear Sir or Madam”?",
+      "opciones": {
+        "a": "Best wishes,",
+        "b": "Cheers,",
+        "c": "Yours sincerely,",
+        "d": "Yours faithfully,"
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 107,
+      "unidad": "UT6",
+      "enunciado": "Which is the best opening sentence for a letter of application?",
+      "opciones": {
+        "a": "I am writing to apply for the position of Hospital Assistant.",
+        "b": "Please give me the Hospital Assistant job.",
+        "c": "I saw your ad.",
+        "d": "I really want this job and I hope you give it to me."
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 108,
+      "unidad": "UT6",
+      "enunciado": "Which sentence explains why you want a hospital job in a formal way?",
+      "opciones": {
+        "a": "Hospitals are interesting, so I’ll try.",
+        "b": "I want to work in a hospital because I like helping people.",
+        "c": "My parents told me to apply.",
+        "d": "I want money, so this job is good."
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 109,
+      "unidad": "UT6",
+      "enunciado": "Which sentence is the most polite way to ask for an interview?",
+      "opciones": {
+        "a": "Can I have an interview?",
+        "b": "I would be grateful if you could consider me for an interview.",
+        "c": "You must give me an interview.",
+        "d": "Give me an interview, please."
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 110,
+      "unidad": "UT6",
+      "enunciado": "In a complaint letter, which is the most formal request for action?",
+      "opciones": {
+        "a": "A refund or replacement is expected as soon as possible.",
+        "b": "Please send it tomorrow.",
+        "c": "I want my money back now.",
+        "d": "You need to fix this quickly."
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 111,
+      "unidad": "UT6",
+      "enunciado": "Which sentence is written in a formal style suitable for a letter of application?",
+      "opciones": {
+        "a": "This job looks cool and I need it.",
+        "b": "I’m good with people and I wanna work with you.",
+        "c": "I’m super nice and easy to get along with.",
+        "d": "I have good communication skills and I enjoy working with people."
+      },
+      "respuesta_correcta": "d"
+    },
+    {
+      "numero": 112,
+      "unidad": "UT6",
+      "enunciado": "Why should contractions (like I’m or don’t) be avoided in a letter of application?",
+      "opciones": {
+        "a": "Because they are old-fashioned",
+        "b": "Because they are informal",
+        "c": "Because they are too long",
+        "d": "Because they are not understood"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 113,
+      "unidad": "UT6",
+      "enunciado": "She usually _______ her homework after dinner.",
+      "opciones": {
+        "a": "do",
+        "b": "is doing",
+        "c": "does",
+        "d": "did"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 114,
+      "unidad": "UT6",
+      "enunciado": "I _______ in this town since I was a child.",
+      "opciones": {
+        "a": "lived",
+        "b": "live",
+        "c": "have lived",
+        "d": "am living"
+      },
+      "respuesta_correcta": "c"
+    },
+    {
+      "numero": 115,
+      "unidad": "UT6",
+      "enunciado": "Look at those dark clouds! It _______ rain soon.",
+      "opciones": {
+        "a": "is going to",
+        "b": "was going to",
+        "c": "has",
+        "d": "will"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 116,
+      "unidad": "UT6",
+      "enunciado": "I promise I _______ help you with your letter later.",
+      "opciones": {
+        "a": "will",
+        "b": "am going to",
+        "c": "do",
+        "d": "have"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 117,
+      "unidad": "UT6",
+      "enunciado": "They _______ already finished their project.",
+      "opciones": {
+        "a": "are",
+        "b": "have",
+        "c": "will",
+        "d": "did"
+      },
+      "respuesta_correcta": "b"
+    },
+    {
+      "numero": 118,
+      "unidad": "UT6",
+      "enunciado": "Every Monday, she _______ to the hospital to volunteer.",
+      "opciones": {
+        "a": "goes",
+        "b": "go",
+        "c": "went",
+        "d": "is going"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 119,
+      "unidad": "UT6",
+      "enunciado": "Be careful! That box looks heavy. I _______ carry it for you.",
+      "opciones": {
+        "a": "will",
+        "b": "did",
+        "c": "have",
+        "d": "am going to"
+      },
+      "respuesta_correcta": "a"
+    },
+    {
+      "numero": 120,
+      "unidad": "UT6",
+      "enunciado": "We _______ visit my grandparents this weekend. It’s already planned.",
+      "opciones": {
+        "a": "did",
+        "b": "have",
+        "c": "will",
+        "d": "are going to"
+      },
+      "respuesta_correcta": "d"
+    }
+  ]
+}
