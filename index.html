@@ -4,12 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AsirTestLab</title>
+  <meta name="theme-color" content="#0a0c0f" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🖥️</text></svg>">
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Saltar al contenido</a>
+  <!-- Región para anunciar cambios a lectores de pantalla -->
+  <div id="sr-announcer" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
 
   <!-- SCREEN 1: Subject Selection -->
   <div id="screen-subject" class="screen active">
@@ -18,16 +23,21 @@
       <div class="logo"><span>ASIR</span>TEST<span>LAB</span></div>
       <p class="tagline">Simulacros de examen · ASIR Y Ciberseguridad · By Rubens Ballester </p>
     </header>
-    <main class="subject-grid-container">
-      <h1 class="section-title">Elige una <em>categoría</em></h1>
+    <main class="subject-grid-container" id="main-content">
+      <h1 class="section-title" data-screen-title>Elige una <em>categoría</em></h1>
+      <p class="hint-text">Test de práctica con corrección inmediata</p>
       <div class="subject-grid" id="subject-grid"></div>
+      <section class="modes-section" aria-labelledby="modes-title">
+        <h2 class="modes-title" id="modes-title">Otros modos</h2>
+        <div class="modes-grid" id="modes-grid"></div>
+      </section>
     </main>
   </div>
 
   <!-- SCREEN 1b: Subject selection within a category -->
   <div id="screen-category-subjects" class="screen">
     <div class="bg-grid"></div>
-    <button class="btn-back" id="back-from-category">← Volver</button>
+    <button class="btn-back" id="back-from-category"><span aria-hidden="true">←</span> Volver</button>
     <main class="subject-grid-container">
       <div class="comp-header">
         <div class="comp-header-top">
@@ -35,7 +45,7 @@
           <span class="comp-badge hidden" id="category-comp-badge">⚡ MODO COMPETITIVO</span>
           <span class="study-badge hidden" id="category-study-badge">📚 MODO ESTUDIO</span>
         </div>
-        <h2 class="section-title" id="category-screen-title">Elige una <em>asignatura</em></h2>
+        <h2 class="section-title" id="category-screen-title" data-screen-title>Elige una <em>asignatura</em></h2>
         <p class="hint-text comp-hint hidden" id="category-hint"></p>
       </div>
       <div class="subject-grid" id="category-subject-grid"></div>
@@ -45,16 +55,16 @@
   <!-- SCREEN 2: Question Count Selection -->
   <div id="screen-count" class="screen">
     <div class="bg-grid"></div>
-    <button class="btn-back" id="back-to-subject">← Volver</button>
+    <button class="btn-back" id="back-to-subject"><span aria-hidden="true">←</span> Volver</button>
     <main class="count-container">
       <div class="subject-badge" id="selected-subject-badge"></div>
-      <h2 class="section-title">¿Cuántas <em>preguntas</em>?</h2>
+      <h2 class="section-title" data-screen-title>¿Cuántas <em>preguntas</em>?</h2>
       <p class="hint-text">Disponibles: <span id="total-available">0</span> preguntas en el banco</p>
       <div class="count-options" id="count-options"></div>
       <div class="custom-count-wrap">
-        <label>Número personalizado:</label>
+        <label for="custom-count">Número personalizado:</label>
         <div class="custom-input-row">
-          <input type="number" id="custom-count" min="1" placeholder="Ej: 42" />
+          <input type="number" id="custom-count" min="1" inputmode="numeric" placeholder="Ej: 42" />
           <button class="btn-primary" id="btn-custom-start">Empezar</button>
         </div>
       </div>
@@ -65,32 +75,32 @@
   <div id="screen-test" class="screen">
     <div class="bg-grid"></div>
     <div class="test-header">
-      <button class="btn-back" id="back-to-count">← Salir</button>
+      <button class="btn-back" id="back-to-count"><span aria-hidden="true">←</span> Salir</button>
       <div class="test-meta">
         <span class="subject-chip" id="test-subject-chip"></span>
         <span class="progress-text"><span id="q-current">1</span> / <span id="q-total">10</span></span>
       </div>
       <div class="score-live">
-        <span class="score-correct" id="live-correct">0</span>✓
-        <span class="score-wrong" id="live-wrong">0</span>✗
+        <span class="score-correct"><span id="live-correct">0</span><span aria-hidden="true">✓</span><span class="sr-only"> aciertos</span></span>
+        <span class="score-wrong"><span id="live-wrong">0</span><span aria-hidden="true">✗</span><span class="sr-only"> fallos</span></span>
       </div>
     </div>
     <!-- Timer row (only visible in competitive) -->
     <div class="timer-row hidden" id="timer-row">
-      <span class="timer-label">⏱ Tiempo</span>
-      <span class="timer-display" id="comp-timer">00:00</span>
+      <span class="timer-label"><span aria-hidden="true">⏱</span> Tiempo</span>
+      <span class="timer-display" id="comp-timer" role="timer" aria-label="Tiempo transcurrido">00:00</span>
       <span class="timer-penalty-note">penalización −1 por cada 3 fallos</span>
     </div>
-    <div class="progress-bar-wrap">
+    <div class="progress-bar-wrap" aria-hidden="true">
       <div class="progress-bar" id="progress-bar"></div>
     </div>
     <main class="test-body">
       <div class="question-card" id="question-card">
-        <p class="question-number" id="question-number">Pregunta 1</p>
-        <p class="question-text" id="question-text"></p>
-        <div class="options-grid" id="options-grid"></div>
+        <h2 class="question-number" id="question-number">Pregunta 1</h2>
+        <p class="question-text" id="question-text" tabindex="-1"></p>
+        <div class="options-grid" id="options-grid" role="group" aria-label="Opciones de respuesta"></div>
         <div class="explanation-box hidden" id="explanation-box"></div>
-        <button class="btn-primary btn-next hidden" id="btn-next">Siguiente →</button>
+        <button class="btn-primary btn-next hidden" id="btn-next">Siguiente <span aria-hidden="true">→</span></button>
       </div>
     </main>
   </div>
@@ -100,13 +110,13 @@
     <div class="bg-grid"></div>
     <main class="results-container">
       <div class="results-card">
-        <div class="result-emoji" id="result-emoji">🎉</div>
-        <h2 class="results-title">Resultado</h2>
+        <div class="result-emoji" id="result-emoji" aria-hidden="true">🎉</div>
+        <h2 class="results-title" data-screen-title>Resultado</h2>
         <div class="score-display">
           <span class="score-big" id="score-percent">0%</span>
           <span class="score-fraction" id="score-fraction">0/0 correctas</span>
         </div>
-        <div class="score-bar-wrap">
+        <div class="score-bar-wrap" aria-hidden="true">
           <div class="score-bar-fill" id="score-bar-fill"></div>
         </div>
         <p class="score-message" id="score-message"></p>
@@ -130,14 +140,14 @@
   <!-- SCREEN 5: Competitive — Subject Selection -->
   <div id="screen-competitive" class="screen">
     <div class="bg-grid"></div>
-    <button class="btn-back" id="back-from-competitive">← Volver</button>
+    <button class="btn-back" id="back-from-competitive"><span aria-hidden="true">←</span> Volver</button>
     <main class="subject-grid-container">
       <div class="comp-header">
         <div class="comp-header-top">
           <span class="comp-badge">⚡ MODO COMPETITIVO</span>
-          <button class="btn-ranking" id="btn-view-ranking">🏆 Ver ranking</button>
+          <button class="btn-ranking" id="btn-view-ranking"><span aria-hidden="true">🏆</span> Ver ranking</button>
         </div>
-        <h2 class="section-title">Elige una <em>categoría</em></h2>
+        <h2 class="section-title" data-screen-title>Elige una <em>categoría</em></h2>
         <p class="hint-text comp-hint">30 preguntas aleatorias · Penalización −1/3 por fallo · Desempate por tiempo</p>
       </div>
       <div class="subject-grid" id="comp-subject-grid"></div>
@@ -149,13 +159,13 @@
     <div class="bg-grid"></div>
     <main class="submit-container">
       <div class="submit-card">
-        <div class="result-emoji" id="submit-emoji">🏆</div>
-        <h2 class="submit-title">¡Test completado!</h2>
+        <div class="result-emoji" id="submit-emoji" aria-hidden="true">🏆</div>
+        <h2 class="submit-title" data-screen-title>¡Test completado!</h2>
         <div class="score-display">
           <span class="score-big" id="submit-percent">0%</span>
           <span class="score-fraction" id="submit-fraction">0/30 correctas</span>
         </div>
-        <div class="score-bar-wrap" style="margin-bottom:16px">
+        <div class="score-bar-wrap" style="margin-bottom:16px" aria-hidden="true">
           <div class="score-bar-fill" id="submit-bar"></div>
         </div>
         <!-- Penalty breakdown -->
@@ -165,12 +175,12 @@
           <span class="submit-time-label">⏱ Tiempo total:</span>
           <span class="submit-time-val" id="submit-time">00:00</span>
         </div>
-        <p class="submit-label">Introduce tu nombre para guardar el resultado:</p>
+        <label class="submit-label" for="player-name">Introduce tu nombre para guardar el resultado:</label>
         <div class="submit-input-row">
-          <input type="text" id="player-name" maxlength="30" placeholder="Tu nombre…" autocomplete="off" />
+          <input type="text" id="player-name" maxlength="30" placeholder="Tu nombre…" autocomplete="nickname" aria-describedby="submit-error" />
           <button class="btn-primary" id="btn-save-score">Guardar 🏅</button>
         </div>
-        <p class="submit-error hidden" id="submit-error"></p>
+        <p class="submit-error hidden" id="submit-error" role="alert"></p>
         <button class="btn-secondary" id="btn-skip-save">Omitir y ver ranking</button>
       </div>
     </main>
@@ -180,33 +190,36 @@
   <div id="screen-ranking" class="screen">
     <div class="bg-grid"></div>
     <div class="ranking-header">
-      <button class="btn-back" id="back-from-ranking">← Inicio</button>
-      <h2 class="ranking-title">🏆 Ranking Global</h2>
-      <select id="ranking-filter" class="ranking-select">
+      <button class="btn-back" id="back-from-ranking"><span aria-hidden="true">←</span> Inicio</button>
+      <h2 class="ranking-title" data-screen-title><span aria-hidden="true">🏆</span> Ranking Global</h2>
+      <select id="ranking-filter" class="ranking-select" aria-label="Filtrar ranking por asignatura">
         <option value="all">Todas las asignaturas</option>
       </select>
     </div>
     <main class="ranking-body">
-      <div class="loading-overlay" id="ranking-loading">Cargando ranking…</div>
-      <table class="ranking-table hidden" id="ranking-table">
-        <thead>
-          <tr><th>#</th><th>Nombre</th><th>Asignatura</th><th>Puntuación</th><th>%</th><th>Tiempo</th><th>Fecha</th></tr>
-        </thead>
-        <tbody id="ranking-tbody"></tbody>
-      </table>
+      <div class="loading-overlay" id="ranking-loading" role="status">Cargando ranking…</div>
+      <div class="table-scroll">
+        <table class="ranking-table hidden" id="ranking-table">
+          <caption class="sr-only">Clasificación global del modo competitivo</caption>
+          <thead>
+            <tr><th scope="col">#</th><th scope="col">Nombre</th><th scope="col">Asignatura</th><th scope="col">Puntuación</th><th scope="col">%</th><th scope="col">Tiempo</th><th scope="col">Fecha</th></tr>
+          </thead>
+          <tbody id="ranking-tbody"></tbody>
+        </table>
+      </div>
       <p class="ranking-empty hidden" id="ranking-empty">No hay resultados todavía. ¡Sé el primero!</p>
     </main>
   </div>
   <!-- SCREEN 8: Study Mode — Subject Selection -->
   <div id="screen-study-subjects" class="screen">
     <div class="bg-grid"></div>
-    <button class="btn-back" id="back-from-study-subjects">← Volver</button>
+    <button class="btn-back" id="back-from-study-subjects"><span aria-hidden="true">←</span> Volver</button>
     <main class="subject-grid-container">
       <div class="comp-header">
         <div class="comp-header-top">
           <span class="study-badge">📚 MODO ESTUDIO</span>
         </div>
-        <h2 class="section-title">Elige una <em>categoría</em></h2>
+        <h2 class="section-title" data-screen-title>Elige una <em>categoría</em></h2>
         <p class="hint-text comp-hint">Preguntas en orden o mezcladas · Revelar respuestas al instante · Sin límite de tiempo</p>
       </div>
       <div class="subject-grid" id="study-subject-grid"></div>
@@ -217,34 +230,32 @@
   <div id="screen-study-session" class="screen">
     <div class="bg-grid"></div>
     <div class="test-header">
-      <button class="btn-back" id="back-from-study-session">← Salir</button>
+      <button class="btn-back" id="back-from-study-session"><span aria-hidden="true">←</span> Salir</button>
       <!-- Question Selector Dropdown -->
       <div class="study-navigator-dropdown-wrap">
-        <select id="study-question-selector" class="study-select"></select>
+        <select id="study-question-selector" class="study-select" aria-label="Ir a la pregunta"></select>
       </div>
       <div class="test-meta">
         <span class="study-chip" id="study-session-chip">📚 BBDD</span>
         <span class="progress-text"><span class="study-lbl-pregunta">Pregunta </span><span id="study-current">1</span> / <span id="study-total">120</span></span>
       </div>
     </div>
-    
 
-
-    <div class="progress-bar-wrap">
+    <div class="progress-bar-wrap" aria-hidden="true">
       <div class="progress-bar" id="study-progress-bar"></div>
     </div>
 
     <main class="test-body">
       <div class="question-card" id="study-question-card">
-        <p class="question-number" id="study-question-number">Pregunta 1</p>
-        <p class="question-text" id="study-question-text"></p>
-        <div class="options-grid" id="study-options-grid"></div>
+        <h2 class="question-number" id="study-question-number">Pregunta 1</h2>
+        <p class="question-text" id="study-question-text" tabindex="-1"></p>
+        <div class="options-grid" id="study-options-grid" role="group" aria-label="Opciones de respuesta"></div>
         <div class="explanation-box hidden" id="study-explanation-box"></div>
         
         <!-- Navigation Row inside the card -->
         <div class="study-nav-buttons">
-          <button class="btn-secondary btn-study-nav" id="btn-study-prev">← Anterior</button>
-          <button class="btn-primary btn-study-nav" id="btn-study-next">Siguiente →</button>
+          <button class="btn-secondary btn-study-nav" id="btn-study-prev"><span aria-hidden="true">←</span> Anterior</button>
+          <button class="btn-primary btn-study-nav" id="btn-study-next">Siguiente <span aria-hidden="true">→</span></button>
         </div>
       </div>
     </main>

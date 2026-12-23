@@ -99,13 +99,59 @@ let state = {
 // ── HELPERS ───────────────────────────────────────────────────────────────────
 const $ = (id) => document.getElementById(id);
 
-const showScreen = (id) => {
+const APP_NAME = 'AsirTestLab';
+
+const showScreen = (id, { focusTarget, title } = {}) => {
   document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
-  $(id).classList.add('active');
+  const screen = $(id);
+  screen.classList.add('active');
   window.scrollTo(0, 0);
   state.focusedElementIndex = -1;
   updateKeyboardFocus();
+
+  // Título de la pestaña + foco en el encabezado para lectores de pantalla y teclado
+  const titleEl = screen.querySelector('[data-screen-title]');
+  const label = title || (titleEl ? titleEl.textContent.replace(/\s+/g, ' ').trim() : '');
+  document.title = (id === 'screen-subject' || !label) ? APP_NAME : `${label} · ${APP_NAME}`;
+
+  const target = focusTarget || titleEl || screen.querySelector('h1, h2');
+  if (target) {
+    if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+    target.focus({ preventScroll: true });
+  }
 };
+
+// Anuncia un mensaje a lectores de pantalla (región aria-live)
+function announce(msg) {
+  const region = $('sr-announcer');
+  if (!region) return;
+  region.textContent = '';
+  // Pequeño retardo para que el cambio se detecte aunque el texto se repita
+  setTimeout(() => { region.textContent = msg; }, 50);
+}
+
+// Contraste: elige texto negro o blanco sobre un color de fondo
+function relLuminance(hex) {
+  const h = String(hex || '').replace('#', '');
+  if (!/^[0-9a-fA-F]{6}$/.test(h)) return 0.5;
+  const [r, g, b] = [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16) / 255)
+    .map(v => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4));
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+
+function readableTextOn(hex) {
+  const l = relLuminance(hex);
+  const contrastBlack = (l + 0.05) / 0.05;
+  const contrastWhite = 1.05 / (l + 0.05);
+  return contrastBlack >= contrastWhite ? '#000' : '#fff';
+}
+
+// Aplica el acento de la asignatura (y su color de texto legible) a un contenedor
+function setSubjectAccent(el, color) {
+  if (!el || !color) return;
+  el.style.setProperty('--subject-accent', color);
+  el.style.setProperty('--subject-accent-contrast', readableTextOn(color));
+}
 
 function esc(str) {
   return String(str)
@@ -127,7 +173,13 @@ function shuffle(arr) {
 
 function showToast(msg, type = 'error') {
   let t = document.querySelector('.toast');
-  if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
+  if (!t) {
+    t = document.createElement('div');
+    t.className = 'toast';
+    t.setAttribute('role', 'status');
+    t.setAttribute('aria-live', 'polite');
+    document.body.appendChild(t);
+  }
   t.textContent = msg;
   t.style.background = type === 'success' ? 'var(--correct)' : 'var(--wrong)';
   t.classList.add('show');
@@ -186,17 +238,23 @@ function calcPuntuacion(correct, wrong) {
 }
 
 // ── GROUP & SUBJECT CARDS ─────────────────────────────────────────────────────
+function createCardButton(className) {
+  const card = document.createElement('button');
+  card.type = 'button';
+  card.className = className;
+  return card;
+}
+
 function createGroupCard(group, onClick, index) {
-  const card = document.createElement('div');
-  card.className = 'subject-card group-card';
+  const card = createCardButton('subject-card group-card');
   card.style.setProperty('--card-accent', group.color);
   card.style.setProperty('--i', index);
   const count = getSubjectsByGroup(group.key).length;
   card.innerHTML = `
-    <div class="card-icon">${group.icon}</div>
-    <div class="card-name">${group.name}</div>
-    <div class="card-abbr">${group.description}</div>
-    <div class="card-count">${count} asignaturas</div>
+    <span class="card-icon" aria-hidden="true">${group.icon}</span>
+    <span class="card-name">${group.name}</span>
+    <span class="card-abbr">${group.description}</span>
+    <span class="card-count">${count} asignaturas</span>
   `;
   card.addEventListener('click', onClick);
   return card;
@@ -230,16 +288,15 @@ function renderAsirSemesterGrid(mode) {
   setCategoryScreenHints(mode);
 
   ASIR_SEMESTERS.forEach((sem, i) => {
-    const card = document.createElement('div');
-    card.className = 'subject-card group-card semester-card';
+    const card = createCardButton('subject-card group-card semester-card');
     card.style.setProperty('--card-accent', sem.color);
     card.style.setProperty('--i', i);
     const count = getSubjectsByGroup('asir', sem.key).length;
     card.innerHTML = `
-      <div class="card-icon">${sem.icon}</div>
-      <div class="card-name">${sem.name}</div>
-      <div class="card-abbr">${sem.description}</div>
-      <div class="card-count">${count} asignaturas</div>
+      <span class="card-icon" aria-hidden="true">${sem.icon}</span>
+      <span class="card-name">${sem.name}</span>
+      <span class="card-abbr">${sem.description}</span>
+      <span class="card-count">${count} asignaturas</span>
     `;
     card.addEventListener('click', () => openAsirSemester(sem.key));
     grid.appendChild(card);
@@ -250,6 +307,17 @@ function openAsirSemester(semesterKey) {
   const { mode } = state.categoryContext;
   state.categoryContext.semester = semesterKey;
   renderCategorySubjectGrid('asir', mode, semesterKey);
+  focusCategoryTitle();
+}
+
+// Al cambiar el contenido de la pantalla de categoría sin cambiar de pantalla
+function focusCategoryTitle() {
+  const title = $('category-screen-title');
+  document.title = `${title.textContent.replace(/\s+/g, ' ').trim()} · ${APP_NAME}`;
+  title.setAttribute('tabindex', '-1');
+  title.focus({ preventScroll: true });
+  window.scrollTo(0, 0);
+  state.focusedElementIndex = -1;
 }
 
 function renderCategorySubjectGrid(groupKey, mode, semesterKey = null) {
@@ -265,8 +333,8 @@ function renderCategorySubjectGrid(groupKey, mode, semesterKey = null) {
   setCategoryScreenHints(mode);
 
   getSubjectsByGroup(groupKey, semesterKey).forEach((subj, i) => {
-    const card = document.createElement('div');
-    card.className = 'subject-card' + (subj.comingSoon ? ' subject-card--soon' : '');
+    const card = createCardButton('subject-card' + (subj.comingSoon ? ' subject-card--soon' : ''));
+    if (subj.comingSoon) card.setAttribute('aria-disabled', 'true');
     card.style.setProperty('--card-accent', subj.color);
     card.style.setProperty('--i', i);
 
@@ -274,27 +342,27 @@ function renderCategorySubjectGrid(groupKey, mode, semesterKey = null) {
 
     if (mode === 'competitive') {
       card.innerHTML = `
-        <div class="card-icon">${subj.icon}</div>
-        <div class="card-name">${subj.name}</div>
-        <div class="card-abbr">${subj.abbr}</div>
-        <div class="card-count" style="color:${subj.color}">${subj.comingSoon ? 'Próximamente' : `${COMP_QUESTIONS} preguntas`}</div>
+        <span class="card-icon" aria-hidden="true">${subj.icon}</span>
+        <span class="card-name">${subj.name}</span>
+        <span class="card-abbr">${subj.abbr}</span>
+        <span class="card-count">${subj.comingSoon ? 'Próximamente' : `${COMP_QUESTIONS} preguntas`}</span>
       `;
       card.addEventListener('click', () => (subj.comingSoon ? onSoonClick() : startCompetitive(subj)));
     } else if (mode === 'study') {
       card.innerHTML = `
-        <div class="card-icon">${subj.icon}</div>
-        <div class="card-name">${subj.name}</div>
-        <div class="card-abbr">${subj.abbr}</div>
-        <div class="card-count" id="study-count-${subj.key}" style="color:${subj.color}">${subj.comingSoon ? 'Próximamente' : 'Cargando…'}</div>
+        <span class="card-icon" aria-hidden="true">${subj.icon}</span>
+        <span class="card-name">${subj.name}</span>
+        <span class="card-abbr">${subj.abbr}</span>
+        <span class="card-count" id="study-count-${subj.key}">${subj.comingSoon ? 'Próximamente' : 'Cargando…'}</span>
       `;
       card.addEventListener('click', () => (subj.comingSoon ? onSoonClick() : startStudySession(subj)));
       if (!subj.comingSoon) loadStudyQuestionCount(subj);
     } else {
       card.innerHTML = `
-        <div class="card-icon">${subj.icon}</div>
-        <div class="card-name">${subj.name}</div>
-        <div class="card-abbr">${subj.abbr}</div>
-        <div class="card-count" id="count-${subj.key}">${subj.comingSoon ? 'Próximamente' : 'Cargando…'}</div>
+        <span class="card-icon" aria-hidden="true">${subj.icon}</span>
+        <span class="card-name">${subj.name}</span>
+        <span class="card-abbr">${subj.abbr}</span>
+        <span class="card-count" id="count-${subj.key}">${subj.comingSoon ? 'Próximamente' : 'Cargando…'}</span>
       `;
       card.addEventListener('click', () => (subj.comingSoon ? onSoonClick() : selectSubject(subj)));
       if (!subj.comingSoon) loadQuestionCount(subj);
@@ -309,6 +377,7 @@ function goBackFromCategory() {
   if (group === 'asir' && semester) {
     state.categoryContext.semester = null;
     renderAsirSemesterGrid(mode);
+    focusCategoryTitle();
     return;
   }
   if (mode === 'competitive') showScreen('screen-competitive');
@@ -335,38 +404,42 @@ function goBackToSubjectPicker() {
 
 // ── SCREEN 1: SUBJECT GRID ────────────────────────────────────────────────────
 function renderSubjectGrid() {
+  // Acción principal: categorías del modo práctica
   const grid = $('subject-grid');
   grid.innerHTML = '';
-
-  const compCard = document.createElement('div');
-  compCard.className = 'subject-card comp-card';
-  compCard.innerHTML = `
-    <div class="card-icon">⚡</div>
-    <div class="comp-card-text">
-      <div class="card-name">Modo Competitivo</div>
-      <div class="card-abbr">30 preguntas · Ranking global · Con penalización</div>
-    </div>
-    <span class="comp-card-cta">Jugar →</span>
-  `;
-  compCard.addEventListener('click', () => showScreen('screen-competitive'));
-  grid.appendChild(compCard);
-
-  const studyCard = document.createElement('div');
-  studyCard.className = 'subject-card study-card';
-  studyCard.innerHTML = `
-    <div class="card-icon">📚</div>
-    <div class="study-card-text">
-      <div class="card-name">Modo Estudio</div>
-      <div class="card-abbr">Sin presión · Ver respuestas e índices · Todas las preguntas</div>
-    </div>
-    <span class="study-card-cta">Estudiar →</span>
-  `;
-  studyCard.addEventListener('click', () => { renderStudySubjectGrid(); showScreen('screen-study-subjects'); });
-  grid.appendChild(studyCard);
-
   SUBJECT_GROUPS.forEach((group, idx) => {
     grid.appendChild(createGroupCard(group, () => openCategorySubjects(group.key, 'normal'), idx));
   });
+
+  // Acciones secundarias: otros modos
+  const modes = $('modes-grid');
+  modes.innerHTML = '';
+
+  const compCard = createCardButton('subject-card mode-card comp-card');
+  compCard.style.setProperty('--i', SUBJECT_GROUPS.length);
+  compCard.innerHTML = `
+    <span class="card-icon" aria-hidden="true">⚡</span>
+    <span class="comp-card-text">
+      <span class="card-name">Modo Competitivo</span>
+      <span class="card-abbr">30 preguntas · Ranking global · Con penalización</span>
+    </span>
+    <span class="comp-card-cta" aria-hidden="true"><span class="cta-label">Jugar</span> →</span>
+  `;
+  compCard.addEventListener('click', () => showScreen('screen-competitive'));
+  modes.appendChild(compCard);
+
+  const studyCard = createCardButton('subject-card mode-card study-card');
+  studyCard.style.setProperty('--i', SUBJECT_GROUPS.length + 1);
+  studyCard.innerHTML = `
+    <span class="card-icon" aria-hidden="true">📚</span>
+    <span class="study-card-text">
+      <span class="card-name">Modo Estudio</span>
+      <span class="card-abbr">Sin presión · Ver respuestas e índices · Todas las preguntas</span>
+    </span>
+    <span class="study-card-cta" aria-hidden="true"><span class="cta-label">Estudiar</span> →</span>
+  `;
+  studyCard.addEventListener('click', () => { renderStudySubjectGrid(); showScreen('screen-study-subjects'); });
+  modes.appendChild(studyCard);
 }
 
 async function loadQuestionCount(subj) {
@@ -459,10 +532,7 @@ async function startStudySession(subj) {
   }
 
   // Set up CSS theme variables for study session screen
-  const studyScreen = $('screen-study-session');
-  if (studyScreen && subj.color) {
-    studyScreen.style.setProperty('--subject-accent', subj.color);
-  }
+  setSubjectAccent($('screen-study-session'), subj.color);
 
   $('study-session-chip').textContent = `📚 ${subj.abbr}`;
   $('study-total').textContent = state.studyQuestions.length;
@@ -488,11 +558,11 @@ async function startStudySession(subj) {
   selector.value = 0;
 
   // Render the first question
-  renderStudyQuestion();
-  showScreen('screen-study-session');
+  renderStudyQuestion({ announceQuestion: false });
+  showScreen('screen-study-session', { focusTarget: $('study-question-text'), title: `Estudio ${subj.abbr}` });
 }
 
-function renderStudyQuestion() {
+function renderStudyQuestion({ announceQuestion = true } = {}) {
   window.scrollTo(0, 0);
   const idx = state.currentIndex;
   const origIdx = state.studyOrder[idx];
@@ -520,33 +590,38 @@ function renderStudyQuestion() {
   const optionsKeys = ['a', 'b', 'c', 'd'].filter(k => q.opciones?.[k] != null);
 
   optionsKeys.forEach(key => {
-    const btn = document.createElement('button');
+    // En modo estudio las opciones son solo contenido (no interactivas)
+    const btn = document.createElement('div');
     btn.className = 'option-btn answered';
     btn.dataset.key = key;
-    btn.innerHTML = `<span class="option-key">${key.toUpperCase()}</span><span>${esc(q.opciones[key])}</span>`;
+    btn.innerHTML = `<span class="option-key">${key.toUpperCase()}</span><span class="option-text">${esc(q.opciones[key])}</span>`;
 
     if (key === q.respuesta_correcta) {
-      btn.classList.add('correct');
+      markOption(btn, 'correct');
     }
     grid.appendChild(btn);
   });
 
   // Explanation box
   const box = $('study-explanation-box');
-  box.textContent = `✓ Respuesta correcta: ${q.respuesta_correcta.toUpperCase()}. ${esc(q.opciones[q.respuesta_correcta])}`;
+  // innerHTML + esc(): antes se usaba textContent + esc() y se veían entidades (&lt; &amp;)
+  box.innerHTML = `<strong class="explanation-verdict"><span aria-hidden="true">✓</span> Respuesta correcta: ${q.respuesta_correcta.toUpperCase()}.</strong> ${esc(q.opciones[q.respuesta_correcta])}`;
   box.className = 'explanation-box correct-feedback';
   box.classList.remove('hidden');
 
   // Navigation button states
   $('btn-study-prev').disabled = (idx === 0);
-  $('btn-study-prev').style.opacity = (idx === 0) ? 0.4 : 1;
-  $('btn-study-prev').style.pointerEvents = (idx === 0) ? 'none' : 'auto';
 
   const isLast = (idx === total - 1);
-  $('btn-study-next').textContent = isLast ? 'Finalizar estudio 🏁' : 'Siguiente →';
-  
-  // Set focus on keyboard navigation if needed
+  $('btn-study-next').innerHTML = isLast
+    ? 'Finalizar estudio <span aria-hidden="true">🏁</span>'
+    : 'Siguiente <span aria-hidden="true">→</span>';
+
   state.focusedElementIndex = -1;
+  // Anunciar la nueva pregunta sin quitar el foco del botón Anterior/Siguiente
+  if (announceQuestion && $('screen-study-session').classList.contains('active')) {
+    announce(`Pregunta ${idx + 1} de ${total}. ${q.enunciado}`);
+  }
 }
 
 
@@ -575,7 +650,7 @@ $('study-question-selector').addEventListener('change', (e) => {
   const idx = state.studyOrder.indexOf(origIdx);
   if (idx !== -1) {
     state.currentIndex = idx;
-    renderStudyQuestion();
+    renderStudyQuestion({ announceQuestion: false });
   }
 });
 
@@ -598,7 +673,7 @@ async function selectSubject(subj) {
 
   // Accent específico para la pantalla de selección de preguntas
   const countContainer = document.querySelector('#screen-count .count-container');
-  if (countContainer) countContainer.style.setProperty('--subject-accent', subj.color);
+  setSubjectAccent(countContainer, subj.color);
 
   $('selected-subject-badge').textContent = `${subj.icon} ${subj.abbr}`;
   $('total-available').textContent = state.allQuestions.length;
@@ -677,10 +752,7 @@ function startTest(count) {
   state.answered      = false;
 
   // Accent específico por asignatura también dentro del test (hover respuestas + chip superior)
-  const testScreen = document.querySelector('#screen-test');
-  if (testScreen && state.subject?.color) {
-    testScreen.style.setProperty('--subject-accent', state.subject.color);
-  }
+  setSubjectAccent($('screen-test'), state.subject?.color);
 
   // Header chip
   const chip = $('test-subject-chip');
@@ -701,7 +773,10 @@ function startTest(count) {
 
   updateLiveScore();
   renderQuestion();
-  showScreen('screen-test');
+  showScreen('screen-test', {
+    focusTarget: $('question-text'),
+    title: `${state.isCompetitive ? 'Competitivo' : 'Test'} ${state.subject.abbr}`,
+  });
 }
 
 // ── SCREEN 3: TEST ────────────────────────────────────────────────────────────
@@ -733,9 +808,10 @@ function renderQuestion() {
   grid.innerHTML = '';
   ['a', 'b', 'c', 'd'].filter(k => q.opciones?.[k] != null).forEach(key => {
     const btn = document.createElement('button');
+    btn.type         = 'button';
     btn.className    = 'option-btn';
     btn.dataset.key  = key;
-    btn.innerHTML    = `<span class="option-key">${key.toUpperCase()}</span><span>${esc(q.opciones[key])}</span>`;
+    btn.innerHTML    = `<span class="option-key">${key.toUpperCase()}</span><span class="option-text">${esc(q.opciones[key])}</span>`;
     btn.addEventListener('click', () => answerQuestion(key));
     grid.appendChild(btn);
   });
@@ -744,6 +820,17 @@ function renderQuestion() {
   $('btn-next').classList.add('hidden');
   state.answered = false;
   state.focusedElementIndex = -1;
+  if ($('screen-test').classList.contains('active')) {
+    $('question-text').focus({ preventScroll: true });
+  }
+}
+
+// Marca una opción como correcta/incorrecta con icono visible + texto para lectores
+function markOption(btn, kind) {
+  btn.classList.add(kind);
+  const label = kind === 'correct' ? 'Respuesta correcta' : 'Tu respuesta, incorrecta';
+  btn.insertAdjacentHTML('beforeend',
+    `<span class="option-mark" aria-hidden="true">${kind === 'correct' ? '✓' : '✗'}</span><span class="sr-only">. ${label}</span>`);
 }
 
 function answerQuestion(chosen) {
@@ -757,19 +844,22 @@ function answerQuestion(chosen) {
 
   state.answers[idx] = { answered: true, correct: isCorrect, chosen, correctKey: correct, questionText: q.enunciado, options: q.opciones };
 
-  document.querySelectorAll('.option-btn').forEach(btn => {
+  document.querySelectorAll('#options-grid .option-btn').forEach(btn => {
     btn.classList.add('answered');
-    if (btn.dataset.key === correct)           btn.classList.add('correct');
-    if (btn.dataset.key === chosen && !isCorrect) btn.classList.add('wrong');
+    btn.setAttribute('aria-disabled', 'true');
+    if (btn.dataset.key === correct)              markOption(btn, 'correct');
+    if (btn.dataset.key === chosen && !isCorrect) markOption(btn, 'wrong');
   });
 
   const box = $('explanation-box');
   if (isCorrect) {
-    box.textContent = '✓ ¡Correcto!';
-    box.className   = 'explanation-box correct-feedback';
+    box.innerHTML = '<strong class="explanation-verdict"><span aria-hidden="true">✓</span> ¡Correcto!</strong>';
+    box.className = 'explanation-box correct-feedback';
+    announce('Correcto.');
   } else {
-    box.textContent = `✗ Incorrecto. La respuesta correcta es ${correct.toUpperCase()}: ${q.opciones[correct]}`;
-    box.className   = 'explanation-box wrong-feedback';
+    box.innerHTML = `<strong class="explanation-verdict"><span aria-hidden="true">✗</span> Incorrecto.</strong> La respuesta correcta es ${correct.toUpperCase()}: ${esc(q.opciones[correct])}`;
+    box.className = 'explanation-box wrong-feedback';
+    announce(`Incorrecto. La respuesta correcta es ${correct.toUpperCase()}: ${q.opciones[correct]}`);
   }
   box.classList.remove('hidden');
 
@@ -777,11 +867,12 @@ function answerQuestion(chosen) {
 
   const isLast   = idx === state.testQuestions.length - 1;
   const nextBtn  = $('btn-next');
-  nextBtn.textContent = isLast ? (state.isCompetitive ? 'Ver mi resultado →' : 'Ver resultados →') : 'Siguiente →';
+  const nextLabel = isLast ? (state.isCompetitive ? 'Ver mi resultado' : 'Ver resultados') : 'Siguiente';
+  nextBtn.innerHTML = `${nextLabel} <span aria-hidden="true">→</span>`;
   nextBtn.classList.remove('hidden');
 
-  // Auto-enfocar el botón Siguiente para navegación por teclado
-  state.focusedElementIndex = 0; 
+  // Auto-enfocar el botón Siguiente (foco real) para teclado y lectores de pantalla
+  state.focusedElementIndex = 0;
   updateKeyboardFocus();
 }
 
@@ -828,13 +919,14 @@ function showResults() {
   $('stat-skip').textContent      = skipped;
 
   showScreen('screen-results');
+  announce(`Resultado: ${pct}%. ${correct} de ${total} correctas. ${msg}`);
   setTimeout(() => { $('score-bar-fill').style.width = `${pct}%`; }, 100);
 
   const reviewList = $('review-list');
   reviewList.innerHTML = '';
   const errors = state.answers.map((a, i) => ({ a, q: state.testQuestions[i], i })).filter(({ a }) => !a || !a.correct);
   if (!errors.length) {
-    reviewList.innerHTML = '<p style="font-family:var(--font-mono);font-size:0.8rem;color:var(--correct);">✓ Sin errores. ¡Todo correcto!</p>';
+    reviewList.innerHTML = '<p class="review-empty"><span aria-hidden="true">✓</span> Sin errores. ¡Todo correcto!</p>';
   } else {
     errors.forEach(({ a, q, i }) => {
       const item = document.createElement('div');
@@ -844,8 +936,8 @@ function showResults() {
       item.innerHTML = `
         <div class="review-q">P${i + 1}. ${esc(q.enunciado)}</div>
         <div class="review-answers">
-          <span class="review-your">✗ ${yourText}</span>
-          <span class="review-correct">✓ ${correctText}</span>
+          <span class="review-your"><span aria-hidden="true">✗</span> ${yourText}</span>
+          <span class="review-correct"><span aria-hidden="true">✓</span> ${correctText}</span>
         </div>`;
       reviewList.appendChild(item);
     });
@@ -893,6 +985,7 @@ function showSubmit() {
   $('player-name').value = '';
 
   showScreen('screen-submit');
+  announce(`Test completado. ${pct}%. ${puntuacion} de ${total} puntos. Tiempo ${formatTime(tiempoSeg)}.`);
   setTimeout(() => { $('submit-bar').style.width = `${Math.min(pct, 100)}%`; }, 100);
 }
 
@@ -935,7 +1028,7 @@ $('btn-save-score').addEventListener('click', async () => {
     $('submit-error').textContent = 'Error al guardar. Inténtalo de nuevo.';
     $('submit-error').classList.remove('hidden');
   } finally {
-    btn.textContent = 'Guardar 🏅';
+    btn.innerHTML = 'Guardar <span aria-hidden="true">🏅</span>';
     btn.disabled    = false;
   }
 });
@@ -980,6 +1073,7 @@ $('back-from-ranking').addEventListener('click', () => showScreen('screen-subjec
 $('ranking-filter').addEventListener('change', () => loadRanking());
 
 async function loadRanking() {
+  $('ranking-loading').textContent = 'Cargando ranking…';
   $('ranking-loading').classList.remove('hidden');
   $('ranking-table').classList.add('hidden');
   $('ranking-empty').classList.add('hidden');
@@ -1013,16 +1107,16 @@ async function loadRanking() {
       const subjAbbr = String(row.asignatura ?? '');
       const subjColor = subjectColorByAbbr[subjAbbr];
       const subjStyle = subjColor
-        ? `color:${subjColor};background:${hexToRgba(subjColor, 0.14)};border-color:${hexToRgba(subjColor, 0.38)};`
+        ? `color:color-mix(in srgb, ${subjColor} 62%, #fff);background:${hexToRgba(subjColor, 0.14)};border-color:${hexToRgba(subjColor, 0.38)};`
         : '';
       const tr = document.createElement('tr');
       tr.innerHTML = `
-        <td><span class="rank-pos ${posClass}">${medal || pos}</span></td>
+        <td><span class="rank-pos ${posClass}">${medal ? `<span aria-hidden="true">${medal}</span><span class="sr-only">${pos}</span>` : pos}</span></td>
         <td><span class="rank-name">${esc(row.nombre)}</span></td>
         <td><span class="rank-subj" style="${subjStyle}">${esc(row.asignatura)}</span></td>
         <td><span class="rank-score">${puntuacionStr}/${row.total}</span></td>
         <td><span class="rank-pct" style="color:${pctColor}">${row.porcentaje ?? '—'}%</span></td>
-        <td><span class="rank-time">⏱ ${tiempoStr}</span></td>
+        <td><span class="rank-time"><span aria-hidden="true">⏱</span> ${tiempoStr}</span></td>
         <td><span class="rank-date">${formatDate(row.fecha)}</span></td>
       `;
       tbody.appendChild(tr);
@@ -1031,6 +1125,7 @@ async function loadRanking() {
     $('ranking-table').classList.remove('hidden');
   } catch (e) {
     console.error(e);
+    $('ranking-loading').classList.remove('hidden');
     $('ranking-loading').textContent = 'Error cargando el ranking.';
   }
 }
@@ -1048,7 +1143,8 @@ function getFocusableElements() {
     case 'screen-test':
       // Si ya se respondió, el foco solo puede ir al botón Siguiente o Salir
       if (state.answered) {
-        return Array.from(activeScreen.querySelectorAll('#btn-next:not(.hidden), #back-to-count'));
+        // Orden explícito: Siguiente primero (querySelectorAll devolvería el orden del DOM)
+        return [$('btn-next'), $('back-to-count')].filter(el => !el.classList.contains('hidden'));
       }
       return Array.from(activeScreen.querySelectorAll('.option-btn, #back-to-count'));
     case 'screen-results':
@@ -1078,18 +1174,39 @@ function updateKeyboardFocus() {
   if (state.focusedElementIndex >= 0 && state.focusedElementIndex < elements.length) {
     const el = elements[state.focusedElementIndex];
     el.classList.add('focused');
-    // Si es un input, le damos el foco real para que pueda escribir
-    if (el.tagName === 'INPUT' || el.tagName === 'SELECT') {
-      el.focus();
-    } else {
-      // Para botones/cards, quitamos el foco real si lo tiene otro input para evitar problemas
-      if (document.activeElement.tagName === 'INPUT') document.activeElement.blur();
-      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    // Foco real: así Tab, flechas y lectores de pantalla comparten la misma posición
+    el.focus({ preventScroll: true });
+    if (el.tagName !== 'INPUT' && el.tagName !== 'SELECT') {
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      el.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
     }
   }
 }
 
+// Sincroniza la navegación por flechas con el foco real (Tab, clic, lector de pantalla)
+document.addEventListener('focusin', (e) => {
+  const elements = getFocusableElements();
+  const idx = elements.indexOf(e.target);
+  if (idx === state.focusedElementIndex) return;
+  document.querySelectorAll('.focused').forEach(el => el.classList.remove('focused'));
+  state.focusedElementIndex = idx;
+  if (idx >= 0 && e.target.matches(':focus-visible')) e.target.classList.add('focused');
+});
+
+// El atajo Enter del campo personalizado y del nombre
+$('custom-count').addEventListener('keydown', (e) => {
+  if (e.key === 'Enter') { e.preventDefault(); $('btn-custom-start').click(); }
+});
+$('player-name').addEventListener('keydown', (e) => {
+  if (e.key === 'Enter') { e.preventDefault(); $('btn-save-score').click(); }
+});
+
 window.addEventListener('keydown', (e) => {
+  // No secuestrar teclas dentro de campos de texto o desplegables
+  const t = e.target;
+  if (t && (t.tagName === 'INPUT' || t.tagName === 'SELECT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+  if (e.altKey || e.ctrlKey || e.metaKey) return;
+
   const elements = getFocusableElements();
   if (!elements.length) return;
 
@@ -1125,16 +1242,21 @@ window.addEventListener('keydown', (e) => {
     if (state.focusedElementIndex >= 0) {
       const el = elements[state.focusedElementIndex];
       // Si es un botón o card, hacemos click
-      if (el.tagName === 'BUTTON' || el.classList.contains('subject-card') || el.classList.contains('option-btn')) {
+      if (el.tagName === 'BUTTON') {
         e.preventDefault();
         el.click();
       }
-      // Si es el input de nombre, el Enter natural del formulario ya debería funcionar o podemos disparar el guardado
-      if (el.id === 'player-name' && e.target === el) {
-        // Dejamos que el Enter natural funcione
-      }
     }
   }
+});
+
+// "Saltar al contenido": lleva al <main> de la pantalla visible
+document.querySelector('.skip-link').addEventListener('click', (e) => {
+  const main = document.querySelector('.screen.active main');
+  if (!main) return;
+  e.preventDefault();
+  main.setAttribute('tabindex', '-1');
+  main.focus();
 });
 
 // ── INIT ──────────────────────────────────────────────────────────────────────
